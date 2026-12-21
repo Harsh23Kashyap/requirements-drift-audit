@@ -1,0 +1,10 @@
+{
+ "superseded": [
+  {
+   "record": "run-amend1-validation.json",
+   "superseded_by": "run-amend1-second-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "reason": "The first record failed on two defects in validate/validate_amend1.py, not in the amendment outputs: (1) ratio intervals kept bootstrap draws whose denominator was zero or negative, so the product gpt-4o excess-ratio lower bound fell to about -2.5 million; AMENDMENT-1 ratios, like the producer's, are defined only on draws with a positive denominator (finite_share reports that share, and with this rule every producer bound matched the saved weights to 4e-15); (2) ratio points were held to the absolute 0.0002 tolerance meant for differences, so a 0.00125 ratio deviation on held_out/llama/excess_ratio failed; the tolerance is now propagated through numerator and denominator. No producer file changed; the first record and its console log are kept unedited."
+  }
+ ]
+}

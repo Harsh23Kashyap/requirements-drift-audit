@@ -1,0 +1,4 @@
+passed=True checks=45 failed=[]
+corruptions rejected: 15 of 15
+A1 validator: {'point': 0.05310498551316639, 'ci95': [0.008619138568579482, 0.10604286048272034], 'share_of_draws_le_0': 0.0068}
+environment/.venv/bin/python -B validate/validate_amend1.py run-amend1   57.37s user 1.86s system 88% cpu 1:06.72 total

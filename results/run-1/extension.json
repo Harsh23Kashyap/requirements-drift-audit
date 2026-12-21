@@ -1,0 +1,510 @@
+{
+ "seeds": [
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "n_perm_per_seed": 2000,
+ "n_boot": 4000,
+ "boot_seed": 20261209,
+ "primary": {
+  "point": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.00491375,
+   "noise_specified": 0.0003938333333333334,
+   "noise_gap": 0.004519916666666666,
+   "excess_unspecified": 0.054530694444444444,
+   "excess_specified": 0.029883944444444446,
+   "excess_difference": 0.02464675,
+   "excess_ratio": 1.8247488896862119
+  },
+  "ci95": {
+   "observed_unspecified": [
+    0.03166666666666667,
+    0.09250694444444447
+   ],
+   "observed_specified": [
+    0.008888888888888889,
+    0.057784722222222244
+   ],
+   "observed_ratio": [
+    1.209046563192905,
+    4.806826036866361
+   ],
+   "noise_unspecified": [
+    0.0005277090277777778,
+    0.011779730555555557
+   ],
+   "noise_specified": [
+    0.00020316458333333333,
+    0.0006225041666666666
+   ],
+   "noise_gap": [
+    0.00011315972222222227,
+    0.011361859722222223
+   ],
+   "excess_unspecified": [
+    0.025949912500000005,
+    0.08823214166666667
+   ],
+   "excess_specified": [
+    0.008763829861111115,
+    0.05728522777777779
+   ],
+   "excess_difference": [
+    0.0033752916666666705,
+    0.04843401180555557
+   ],
+   "excess_ratio": [
+    1.0982437621336376,
+    4.4961050273367915
+   ]
+  },
+  "finite_share": {
+   "observed_unspecified": 1.0,
+   "observed_specified": 1.0,
+   "observed_ratio": 1.0,
+   "noise_unspecified": 1.0,
+   "noise_specified": 1.0,
+   "noise_gap": 1.0,
+   "excess_unspecified": 1.0,
+   "excess_specified": 1.0,
+   "excess_difference": 1.0,
+   "excess_ratio": 1.0
+  },
+  "p_excess_difference_le_0": 0.00925,
+  "primary_margin": 0.0029166,
+  "noise_gap_upper_below_margin": false
+ },
+ "per_seed_point": {
+  "11": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.0049254166666666665,
+   "noise_specified": 0.00040277777777777783,
+   "noise_gap": 0.0045226388888888885,
+   "excess_unspecified": 0.05451902777777778,
+   "excess_specified": 0.029875000000000002,
+   "excess_difference": 0.024644027777777775,
+   "excess_ratio": 1.8249046954904693
+  },
+  "12": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.004909444444444445,
+   "noise_specified": 0.00039486111111111113,
+   "noise_gap": 0.004514583333333333,
+   "excess_unspecified": 0.054535,
+   "excess_specified": 0.02988291666666667,
+   "excess_difference": 0.02465208333333333,
+   "excess_ratio": 1.8249557300018124
+  },
+  "13": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.004910277777777777,
+   "noise_specified": 0.0003881944444444445,
+   "noise_gap": 0.004522083333333333,
+   "excess_unspecified": 0.05453416666666667,
+   "excess_specified": 0.029889583333333334,
+   "excess_difference": 0.024644583333333334,
+   "excess_ratio": 1.824520805743361
+  },
+  "14": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.004889027777777778,
+   "noise_specified": 0.00040236111111111115,
+   "noise_gap": 0.004486666666666667,
+   "excess_unspecified": 0.05455541666666667,
+   "excess_specified": 0.029875416666666668,
+   "excess_difference": 0.02468,
+   "excess_ratio": 1.826097265031171
+  },
+  "15": {
+   "observed_unspecified": 0.059444444444444446,
+   "observed_specified": 0.03027777777777778,
+   "observed_ratio": 1.963302752293578,
+   "noise_unspecified": 0.0049345833333333325,
+   "noise_specified": 0.00038097222222222227,
+   "noise_gap": 0.00455361111111111,
+   "excess_unspecified": 0.05450986111111111,
+   "excess_specified": 0.029896805555555555,
+   "excess_difference": 0.024613055555555558,
+   "excess_ratio": 1.8232670714541224
+  }
+ },
+ "secondary": {
+  "thresholds": {
+   "-0.15": {
+    "point": {
+     "observed_unspecified": 0.07527777777777778,
+     "observed_specified": 0.03833333333333333,
+     "observed_ratio": 1.963768115942029,
+     "noise_unspecified": 0.008623055555555556,
+     "noise_specified": 0.0027716666666666666,
+     "noise_gap": 0.005851388888888889,
+     "excess_unspecified": 0.06665472222222223,
+     "excess_specified": 0.035561666666666665,
+     "excess_difference": 0.03109305555555556,
+     "excess_ratio": 1.8743419099842216
+    },
+    "ci95": {
+     "observed_unspecified": [
+      0.043611111111111114,
+      0.1111111111111111
+     ],
+     "observed_specified": [
+      0.014444444444444444,
+      0.0683402777777778
+     ],
+     "observed_ratio": [
+      1.22471009795448,
+      4.238814081765088
+     ],
+     "noise_unspecified": [
+      0.0035701062500000003,
+      0.015285678472222229
+     ],
+     "noise_specified": [
+      0.0015779270833333335,
+      0.0041485666666666665
+     ],
+     "noise_gap": [
+      0.0007249354166666668,
+      0.01265103958333333
+     ],
+     "excess_unspecified": [
+      0.03504051736111112,
+      0.10224998402777778
+     ],
+     "excess_specified": [
+      0.012233086111111114,
+      0.06488744722222223
+     ],
+     "excess_difference": [
+      0.0056507118055555555,
+      0.05880997708333332
+     ],
+     "excess_ratio": [
+      1.1299270934318228,
+      4.247779278644026
+     ]
+    },
+    "finite_share": {
+     "observed_unspecified": 1.0,
+     "observed_specified": 1.0,
+     "observed_ratio": 1.0,
+     "noise_unspecified": 1.0,
+     "noise_specified": 1.0,
+     "noise_gap": 1.0,
+     "excess_unspecified": 1.0,
+     "excess_specified": 1.0,
+     "excess_difference": 1.0,
+     "excess_ratio": 1.0
+    },
+    "p_excess_difference_le_0": 0.0075,
+    "primary_margin": 0.0029166,
+    "noise_gap_upper_below_margin": false
+   },
+   "-0.1": {
+    "point": {
+     "observed_unspecified": 0.09972222222222223,
+     "observed_specified": 0.051666666666666666,
+     "observed_ratio": 1.9301075268817205,
+     "noise_unspecified": 0.025272777777777776,
+     "noise_specified": 0.013434722222222221,
+     "noise_gap": 0.011838055555555555,
+     "excess_unspecified": 0.07444944444444446,
+     "excess_specified": 0.03823194444444444,
+     "excess_difference": 0.036217500000000014,
+     "excess_ratio": 1.9473099139027141
+    },
+    "ci95": {
+     "observed_unspecified": [
+      0.06304861111111114,
+      0.14028472222222224
+     ],
+     "observed_specified": [
+      0.024722222222222222,
+      0.08361111111111111
+     ],
+     "observed_ratio": [
+      1.2547332367674573,
+      3.480272727272728
+     ],
+     "noise_unspecified": [
+      0.017277545833333335,
+      0.034331003472222225
+     ],
+     "noise_specified": [
+      0.008041576388888892,
+      0.018994168750000002
+     ],
+     "noise_gap": [
+      0.003284414583333334,
+      0.02147031458333334
+     ],
+     "excess_unspecified": [
+      0.04060243125000001,
+      0.11190425069444447
+     ],
+     "excess_specified": [
+      0.014702709722222233,
+      0.06642763750000001
+     ],
+     "excess_difference": [
+      0.008319775694444451,
+      0.06700222291666667
+     ],
+     "excess_ratio": [
+      1.1744242653099772,
+      4.189023463555116
+     ]
+    },
+    "finite_share": {
+     "observed_unspecified": 1.0,
+     "observed_specified": 1.0,
+     "observed_ratio": 1.0,
+     "noise_unspecified": 1.0,
+     "noise_specified": 1.0,
+     "noise_gap": 1.0,
+     "excess_unspecified": 1.0,
+     "excess_specified": 1.0,
+     "excess_difference": 1.0,
+     "excess_ratio": 1.0
+    },
+    "p_excess_difference_le_0": 0.0025,
+    "primary_margin": 0.0029166,
+    "noise_gap_upper_below_margin": false
+   },
+   "-0.05": {
+    "point": {
+     "observed_unspecified": 0.1411111111111111,
+     "observed_specified": 0.08138888888888889,
+     "observed_ratio": 1.733788395904437,
+     "noise_unspecified": 0.09215391666666667,
+     "noise_specified": 0.06079930555555556,
+     "noise_gap": 0.03135461111111111,
+     "excess_unspecified": 0.048957194444444435,
+     "excess_specified": 0.020589583333333328,
+     "excess_difference": 0.028367611111111107,
+     "excess_ratio": 2.3777651860096465
+    },
+    "ci95": {
+     "observed_unspecified": [
+      0.09916666666666667,
+      0.19028472222222223
+     ],
+     "observed_specified": [
+      0.049166666666666664,
+      0.12027777777777778
+     ],
+     "observed_ratio": [
+      1.3002897802904536,
+      2.5019840190411426
+     ],
+     "noise_unspecified": [
+      0.07136594722222223,
+      0.11468147847222225
+     ],
+     "noise_specified": [
+      0.04246977916666668,
+      0.07984459027777781
+     ],
+     "noise_gap": [
+      0.009045763888888886,
+      0.05493906597222223
+     ],
+     "excess_unspecified": [
+      0.017284746527777766,
+      0.08514693819444445
+     ],
+     "excess_specified": [
+      -0.0038587652777777727,
+      0.04879986319444445
+     ],
+     "excess_difference": [
+      0.009170526388888907,
+      0.049861616666666664
+     ],
+     "excess_ratio": [
+      1.3406509625831864,
+      14.177215036007215
+     ]
+    },
+    "finite_share": {
+     "observed_unspecified": 1.0,
+     "observed_specified": 1.0,
+     "observed_ratio": 1.0,
+     "noise_unspecified": 1.0,
+     "noise_specified": 1.0,
+     "noise_gap": 1.0,
+     "excess_unspecified": 1.0,
+     "excess_specified": 1.0,
+     "excess_difference": 1.0,
+     "excess_ratio": 0.9485
+    },
+    "p_excess_difference_le_0": 0.00175,
+    "primary_margin": 0.0029166,
+    "noise_gap_upper_below_margin": false
+   }
+  },
+  "families": {
+   "llama": {
+    "point": {
+     "observed_unspecified": 0.08388888888888889,
+     "observed_specified": 0.028888888888888888,
+     "observed_ratio": 2.9038461538461537,
+     "noise_unspecified": 0.004321555555555555,
+     "noise_specified": 0.0005193888888888889,
+     "noise_gap": 0.0038021666666666664,
+     "excess_unspecified": 0.07956733333333334,
+     "excess_specified": 0.0283695,
+     "excess_difference": 0.05119783333333334,
+     "excess_ratio": 2.8046787336165013
+    },
+    "ci95": {
+     "observed_unspecified": [
+      0.03943055555555561,
+      0.13555555555555557
+     ],
+     "observed_specified": [
+      0.009444444444444445,
+      0.05444444444444444
+     ],
+     "observed_ratio": [
+      1.5215055695292856,
+      7.173976982097186
+     ],
+     "noise_unspecified": [
+      0.000533063888888889,
+      0.010526681944444448
+     ],
+     "noise_specified": [
+      0.00026105000000000003,
+      0.0008242375000000001
+     ],
+     "noise_gap": [
+      -3.4444444444444475e-05,
+      0.010080501388888892
+     ],
+     "excess_unspecified": [
+      0.03511806111111112,
+      0.13185374583333334
+     ],
+     "excess_specified": [
+      0.009030913888888891,
+      0.05369692638888889
+     ],
+     "excess_difference": [
+      0.01266399027777778,
+      0.09615329583333335
+     ],
+     "excess_ratio": [
+      1.4082641402227436,
+      7.110684556135829
+     ]
+    },
+    "finite_share": {
+     "observed_unspecified": 1.0,
+     "observed_specified": 1.0,
+     "observed_ratio": 1.0,
+     "noise_unspecified": 1.0,
+     "noise_specified": 1.0,
+     "noise_gap": 1.0,
+     "excess_unspecified": 1.0,
+     "excess_specified": 1.0,
+     "excess_difference": 1.0,
+     "excess_ratio": 1.0
+    },
+    "p_excess_difference_le_0": 0.0025,
+    "primary_margin": 0.0029166,
+    "noise_gap_upper_below_margin": false
+   },
+   "gpt-4o": {
+    "point": {
+     "observed_unspecified": 0.035,
+     "observed_specified": 0.03166666666666667,
+     "observed_ratio": 1.105263157894737,
+     "noise_unspecified": 0.0055059444444444435,
+     "noise_specified": 0.00026827777777777776,
+     "noise_gap": 0.005237666666666666,
+     "excess_unspecified": 0.029494055555555558,
+     "excess_specified": 0.03139838888888889,
+     "excess_difference": -0.0019043333333333343,
+     "excess_ratio": 0.9393493296719045
+    },
+    "ci95": {
+     "observed_unspecified": [
+      0.015,
+      0.058888888888888886
+     ],
+     "observed_specified": [
+      0.006111111111111111,
+      0.06390277777777782
+     ],
+     "observed_ratio": [
+      0.5806252489048189,
+      3.81893939393939
+     ],
+     "noise_unspecified": [
+      0.0005140166666666668,
+      0.013207202777777776
+     ],
+     "noise_specified": [
+      9.872083333333336e-05,
+      0.000468851388888889
+     ],
+     "noise_gap": [
+      0.000244251388888889,
+      0.01291612638888889
+     ],
+     "excess_unspecified": [
+      0.009608454166666672,
+      0.053349981944444444
+     ],
+     "excess_specified": [
+      0.00601142638888889,
+      0.06349986944444447
+     ],
+     "excess_difference": [
+      -0.025655561111111107,
+      0.019642834722222217
+     ],
+     "excess_ratio": [
+      0.4400063005458206,
+      2.910265507277185
+     ]
+    },
+    "finite_share": {
+     "observed_unspecified": 1.0,
+     "observed_specified": 1.0,
+     "observed_ratio": 0.99975,
+     "noise_unspecified": 1.0,
+     "noise_specified": 1.0,
+     "noise_gap": 1.0,
+     "excess_unspecified": 1.0,
+     "excess_specified": 1.0,
+     "excess_difference": 1.0,
+     "excess_ratio": 0.99975
+    },
+    "p_excess_difference_le_0": 0.55125,
+    "primary_margin": 0.0029166,
+    "noise_gap_upper_below_margin": false
+   }
+  },
+  "permutation_p_below_0.05": {
+   "unspecified": 0.11055555555555556,
+   "specified": 0.06694444444444445
+  }
+ }
+}

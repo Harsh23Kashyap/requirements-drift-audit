@@ -1,0 +1,3 @@
+passed=True checks=62 failed=[]
+corruptions rejected: 10 of 10
+G exact: 0.004514046642637126 [0.00013921926887490845, 0.011355604227052275]

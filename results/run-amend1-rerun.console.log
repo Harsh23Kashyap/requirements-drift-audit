@@ -1,0 +1,51 @@
+{
+ "interactions_all": {
+  "I_excess": {
+   "point": 0.05310216666666667,
+   "ci95": [
+    0.008464463888888898,
+    0.10872783611111105
+   ],
+   "finite_share": 1.0,
+   "share_of_draws_le_0": 0.0081
+  },
+  "D_raw": {
+   "point": 0.051666666666666666,
+   "ci95": [
+    0.006666666666666668,
+    0.10777777777777778
+   ],
+   "finite_share": 1.0,
+   "share_of_draws_le_0": 0.0103
+  },
+  "I_bern": {
+   "point": 0.053063683813369705,
+   "ci95": [
+    0.008324792139907704,
+    0.10868400060089559
+   ],
+   "finite_share": 1.0,
+   "share_of_draws_le_0": 0.0083
+  }
+ },
+ "readings": {
+  "A1": "lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates",
+  "I_bern": "lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates",
+  "agree": true
+ },
+ "mde": {
+  "gpt-4o_excess_difference": 0.03225878273809523,
+  "gpt-4o_raw_gap": 0.03254960317460303
+ },
+ "A7": {
+  "run1_G_ci95": [
+   0.00011315972222222227,
+   0.011361859722222223
+  ],
+  "margin": 0.0029166,
+  "primary_endpoint_text_H0_stands": true,
+  "analysis_plan_text_inconclusive": true,
+  "H1_supported": false
+ }
+}
+PRT_HEAVY_GB=2 python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1  7.86s user 0.78s system 41% cpu 20.847 total

@@ -1,0 +1,123 @@
+{
+ "paper": {
+  "title": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+  "version": "arXiv 2505.13360v3; Findings of ACL 2026, DOI 10.18653/v1/2026.findings-acl.441",
+  "url": "https://arxiv.org/abs/2505.13360v3",
+  "pdf_sha256": "d49939e221e4108545c9bcb88c7b712736d4c18361da33d164f2335064492d9a"
+ },
+ "pages_total": 30,
+ "pages_read": 30,
+ "reading_method": "LaTeX source (acl_latex.tex, 1,760 lines) read end to end for pages 1 to 8 and 12 to 30; reference pages 9 to 11 read in pdftotext output; figure pages rendered with pdftoppm and viewed as images",
+ "figures_total": 18,
+ "figures_inspected": [
+  "Figure 1: teaser, page 2, viewed as image",
+  "Figure 2: implicit_reqs, page 5, image",
+  "Figure 3: regression_plot CDF, page 5, image; 5.9% and 3.0% labels at -20%",
+  "Figure 4: accuracy_N_trend, page 6, image",
+  "Figure 5: requirement_distr, page 12, image",
+  "Figure 6: annotator instruction listing, page 13, text",
+  "Figure 7: existing prompts listing, page 13, text",
+  "Figure 8: brainstorming prompt listing, page 14, text",
+  "Figure 9: error-analysis prompt listing, page 14, text",
+  "Figure 10: evaluation prompts listing, page 15, text",
+  "Figure 11: cyclic prompt design, page 22, image",
+  "Figure 12: prob-N plot, page 23, image",
+  "Figure 13: accuracy_std_per_model violins, page 23, image",
+  "Figure 14: accuracy_drop_with_N histogram, page 23, image",
+  "Figure 15: unoptimized prompt box, page 26, text",
+  "Figure 16: COPRO-optimized prompt box, page 27, text",
+  "Figure 17: website-gen unoptimized prompt, page 29, text",
+  "Figure 18: Bayesian-optimized prompt, page 30, text"
+ ],
+ "tables_inspected": [
+  "Table 1: spec comparison, page 3",
+  "Table 2: optimizer results, page 7, image",
+  "Table 3: guess-rate breakdown, page 24",
+  "Table 4: ANOVA, page 25"
+ ],
+ "code": {
+  "repo": "https://github.com/malusamayo/underspec-analysis",
+  "commit": "1f74df01f121b2a9bc8d11de57edb3d3a48ed2c9",
+  "license": "none (no LICENSE file); private use only",
+  "files_read": [
+   {
+    "path": "analysis-reproduction.ipynb (all 39 cells, source plus saved outputs)",
+    "lines": 945
+   },
+   {
+    "path": "analysis/judge.py lines 230-460 (LLMJudge, calculate_score)",
+    "lines": 231
+   },
+   {
+    "path": "analysis/load_data.py lines 1-56, 200-290, 376-457 (TaskProgram, prepare_dataset, the three task loaders, prepare_data, load_data)",
+    "lines": 229
+   },
+   {
+    "path": "analysis/utils.py lines 1-68 (LM_DICT temperatures, use_lm)",
+    "lines": 68
+   },
+   {
+    "path": "run.py",
+    "lines": 108
+   },
+   {
+    "path": "README.md",
+    "lines": 72
+   },
+   {
+    "path": "pyproject.toml",
+    "lines": 28
+   },
+   {
+    "path": "data/configs/commitpack_main.yaml, product_main.yaml, trip_main.yaml",
+    "lines": 36
+   },
+   {
+    "path": "data/requirements/commitpack.json, product.json, trip.json (fields parsed by script)",
+    "lines": 603
+   },
+   {
+    "path": "data/prompts/*_n10.json (prompt keys)",
+    "lines": 63
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "analysis/judge.py lines 1-229 and 461-514",
+   "reason": "DSPy signatures, EvalGenerator and the __main__ block that build validators with paid APIs; the reproduction re-scores saved verdicts and never calls a judge"
+  },
+  {
+   "path": "analysis/elicitation.py (763 lines), analysis/prompt_gen.py (148)",
+   "reason": "requirement elicitation and prompt generation with LLM calls; outputs are already released in data/"
+  },
+  {
+   "path": "analysis/optimize.py, analysis/optimizers/*.py, analysis/iter_refine.py",
+   "reason": "Sec. 4 prompt optimizers, not the reproduced component"
+  },
+  {
+   "path": "analysis/agent_eval.py (359 lines)",
+   "reason": "website-gen agentic case study (Appendix E)"
+  },
+  {
+   "path": "analysis/utils.py lines 69-182",
+   "reason": "batch inference, embeddings and clustering for elicitation"
+  },
+  {
+   "path": "data/commitpack_357.csv, data/esci.csv, data/travel_conversations.csv",
+   "reason": "raw task inputs; the judged outputs carry the inputs needed"
+  },
+  {
+   "path": "data/prompts/*_n1, n5, n19, n19_optimized",
+   "reason": "Sec. 3.4 and Sec. 4 prompts"
+  }
+ ],
+ "open_questions": [
+  "Split: paper says 15/35/50 and reports the test split; code splits 50/50 and evaluates a 100-example valset. Which split are the released *_valset_evaluated.json files?",
+  "Sec. 3.3 says 22.9% of cases regress; the notebook does not print it. Which threshold and unit give 22.9%?",
+  "The 5.9% is a share of 3,600 (requirement, prompt, model-pair) cells, not of 60 requirements; the text says '5.9% requirements'.",
+  "Sec. 3.2 says 7.9% vs 0.8% after removing conflicts; Appendix C.3 says 7.1% vs 0.8%.",
+  "Cell 4 reads data/all-requirements.csv, which is not in the repository (needed for Sec. 3.2 breakdowns, not for Sec. 3.3).",
+  "Figshare item is shared through a private link behind an AWS WAF challenge; whether a scripted download works is untested."
+ ]
+}

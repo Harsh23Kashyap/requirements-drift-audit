@@ -1,0 +1,4 @@
+passed=False checks=45 failed=['identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)', 'identity: finite shares and shares of draws at or below 0 equal the saved weights', 'independent: every point within 0.0002 of the recomputation from the zips (exact references)', 'independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)']
+corruptions rejected: 15 of 15
+A1 validator: {'point': 0.05310498551316639, 'ci95': [0.008619138568579482, 0.10604286048272034], 'share_of_draws_le_0': 0.0068}
+environment/.venv/bin/python -B validate/validate_amend1.py run-amend1  56.47s user 1.72s system 86% cpu 1:06.92 total

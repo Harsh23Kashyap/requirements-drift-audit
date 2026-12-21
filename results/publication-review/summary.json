@@ -1,0 +1,47 @@
+{
+  "reviewed_at": "2026-12-21T08:51:17.397339+00:00",
+  "scope": "Fresh saved-output validation, no new model or judge execution",
+  "dataset_licence": "CC BY 4.0",
+  "licence_source": "https://figshare.com/s/38acdc02f9cae8c39198",
+  "raw_archive_pins": [
+    {
+      "file": "product-results.zip",
+      "sha256": "9039803e7a32fca6bd3cd239109cffdce6cf9c506649475702aa1d4e25035906",
+      "bytes": 386381558
+    },
+    {
+      "file": "trip-results.zip",
+      "sha256": "6ed60e367222619314f11f18073e7f54e062215d02c4ecc19ba5b7d417fe18fd",
+      "bytes": 334571085
+    },
+    {
+      "file": "commitpack-results.zip",
+      "sha256": "2c23efffb474407af394e468dcdea8ccfece7b9fe7bc086d6b1e335998134aeb",
+      "bytes": 369279190
+    }
+  ],
+  "validators": [
+    {
+      "validator": "primary",
+      "checks": 62,
+      "corruptions_rejected": 10,
+      "all_checks_passed": true
+    },
+    {
+      "validator": "amendment",
+      "checks": 45,
+      "corruptions_rejected": 15,
+      "all_checks_passed": true
+    }
+  ],
+  "core_unit_tests_passed": 13,
+  "original_frozen_paths_unchanged": 15,
+  "original_seals_unchanged": 2,
+  "requirement_text_provenance": "59 exact paper-list matches; final product item is a source-prompt paraphrase present in the released data",
+  "limits": [
+    "Requirement-cluster intervals condition on saved outputs",
+    "Family interaction is post hoc",
+    "No independent judge accuracy or output-sampling validation",
+    "Full archive semantic reading and manual accessibility/usability review incomplete"
+  ]
+}

@@ -1,0 +1,8 @@
+{"t": 1797276622.681411, "event": "start", "run": "run-amend1-rerun"}
+{"t": 1797276634.449572, "event": "inputs_checked", "regressed": [214, 109]}
+{"t": 1797276634.8014562, "event": "bernoulli_done", "distinct_cells": 2342}
+{"t": 1797276634.8052192, "event": "run1_points_matched", "checks": 18}
+{"t": 1797276640.7819588, "event": "stratum_done", "stratum": "all"}
+{"t": 1797276640.8768919, "event": "stratum_done", "stratum": "held_out"}
+{"t": 1797276640.918421, "event": "stratum_done", "stratum": "product"}
+{"t": 1797276640.923768, "event": "done"}

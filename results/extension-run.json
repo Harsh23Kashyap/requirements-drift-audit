@@ -1,0 +1,39 @@
+{
+ "ran": true,
+ "command": "cd toolkit && python3 -m prt heavy -- ../projects/unsaid-requirements/environment/.venv/bin/python ../projects/unsaid-requirements/scripts/with_receipt.py ../projects/unsaid-requirements/results/receipts/sealed-run-1.json.gz -- ../projects/unsaid-requirements/environment/.venv/bin/python ../projects/unsaid-requirements/scripts/run_sealed.py run-1",
+ "started": "2026-12-09T02:45:03Z",
+ "finished": "2026-12-09T02:47:13Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/run-1/reproduction.json",
+  "results/run-1/extension.json",
+  "results/run-1/null_rates.npy",
+  "results/run-1/observed_diffs.npy",
+  "results/run-1/progress.jsonl",
+  "results/receipts/sealed-run-1.json.gz",
+  "results/run-1.attempt3.console.log"
+ ],
+ "receipts": 1,
+ "seal_checked": "python3 -m prt check-seal: PASS seal (before launch); runner preflight check_seal returned no changes",
+ "primary_endpoint": {
+  "name": "noise-floor gap G at -0.2",
+  "value": 0.004519916666666666,
+  "ci95": [
+   0.00011315972222222227,
+   0.011361859722222223
+  ],
+  "margin": 0.0029166,
+  "upper_below_margin": false,
+  "decision": "H1 not supported: the upper 95% bound of G (0.011362) is above the margin M (0.0029166), and the interval straddles M, which the analysis plan classes as inconclusive"
+ },
+ "earlier_attempts": [
+  {
+   "log": "results/run-1.console.log",
+   "note": "empty log from the attempt before the 9 Dec stop; the runner never started (no results/run-1, no receipt)"
+  },
+  {
+   "log": "results/run-1.attempt2.console.log",
+   "note": "queued in prt heavy from 01:51:15Z, ended by an external SIGTERM (exit 143) at 02:28:32Z while waiting for a heavy slot; the runner never started"
+  }
+ ]
+}

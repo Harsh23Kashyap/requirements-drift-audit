@@ -1,0 +1,55 @@
+{
+ "checks": {
+  "product": {
+   "files": 120,
+   "examples_per_file": 100,
+   "requirements": 20,
+   "prompts": 20,
+   "specified_prompts_per_requirement": [
+    10
+   ]
+  },
+  "commitpack": {
+   "files": 120,
+   "examples_per_file": 100,
+   "requirements": 20,
+   "prompts": 20,
+   "specified_prompts_per_requirement": [
+    10
+   ]
+  },
+  "trip": {
+   "files": 120,
+   "examples_per_file": 100,
+   "requirements": 20,
+   "prompts": 20,
+   "specified_prompts_per_requirement": [
+    10
+   ]
+  }
+ },
+ "tasks": [
+  "product",
+  "commitpack",
+  "trip"
+ ],
+ "cells": {
+  "unspecified": 3600,
+  "specified": 3600
+ },
+ "regressed": {
+  "unspecified": 214,
+  "specified": 109
+ },
+ "share": {
+  "unspecified": 0.059444444444444446,
+  "specified": 0.03027777777777778
+ },
+ "ratio": 1.963302752293578,
+ "reported": {
+  "unspecified": 0.059444,
+  "specified": 0.030278,
+  "ratio": 1.963303
+ },
+ "match_6dp": true
+}

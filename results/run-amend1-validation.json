@@ -1,0 +1,1828 @@
+{
+ "validator": "validate/validate_amend1.py",
+ "label": "second implementation, AMENDMENT-1",
+ "run": "run-amend1",
+ "inputs": {
+  "results/run-amend1/amend1.json": "9b7ca16613d14272a61a1e4f2a0e4f7f3408d107a43fc2945c9951b552907896",
+  "results/run-amend1/bern_rates.npy": "4e710a91b50a2ec8343c5bee3bfe1d378214982cf09be80e350d5632edec24d5",
+  "results/run-amend1/boot_weights.npy": "ce210d1e368bf64ac7333d8cb515605f812ef21afc5318f458735fe49c6ddabb",
+  "results/run-1/observed_diffs.npy": "3cd9ddcd438b9f5d5b469529c09878d5062a27b7c9156954b46ce4b0f3932739",
+  "results/run-1/null_rates.npy": "fb09d6f6480559dfa6fa0c12340f350d06748b4d35ff4b3fd4c43e14b8975f35",
+  "results/run-1/extension.json": "d21badf8a3d09f37d677ef47510121d21d6fde3d1f32b1560f18e5413a89229f",
+  "data/requirements/product.json": "e9671ae743f2316f2823b5b3d293655760c7d27adf55edbd90235a8391ab66fb",
+  "data/requirements/commitpack.json": "2a91c0660d6a2e28ca27c700894bcf2a48c25a53a5533e5b3c0081804ee5e364",
+  "data/requirements/trip.json": "fbff1dbae104572346430aae88cc0f4097e1d69a0532a2be804cadc8d0ec9a2a",
+  "data/prompts/product_n10.json": "56c2ed75d37a1cf49d70deda2532f6bd3662a9d924a677f7f51a35df708bdb37",
+  "data/prompts/commitpack_n10.json": "6e2ed380a94c61d0b42ad5a14372d5259d9b8d46eff02734c24e75d549e05aac",
+  "data/prompts/trip_n10.json": "aa4932a94b6b0439ce9f8c80b696b40ad3fe85cf5a29e70e90d614eab1e2ef50",
+  "cache/datasets/figshare-29067656/commitpack-results.zip": "2c23efffb474407af394e468dcdea8ccfece7b9fe7bc086d6b1e335998134aeb",
+  "cache/datasets/figshare-29067656/product-results.zip": "9039803e7a32fca6bd3cd239109cffdce6cf9c506649475702aa1d4e25035906",
+  "cache/datasets/figshare-29067656/trip-results.zip": "6ed60e367222619314f11f18073e7f54e062215d02c4ecc19ba5b7d417fe18fd"
+ },
+ "passed": false,
+ "checks": [
+  {
+   "name": "hash: data/requirements/product.json",
+   "ok": true,
+   "detail": "e9671ae743f2316f"
+  },
+  {
+   "name": "hash: data/requirements/commitpack.json",
+   "ok": true,
+   "detail": "2a91c0660d6a2e28"
+  },
+  {
+   "name": "hash: data/requirements/trip.json",
+   "ok": true,
+   "detail": "fbff1dbae1045723"
+  },
+  {
+   "name": "hash: data/prompts/product_n10.json",
+   "ok": true,
+   "detail": "56c2ed75d37a1cf4"
+  },
+  {
+   "name": "hash: data/prompts/commitpack_n10.json",
+   "ok": true,
+   "detail": "6e2ed380a94c61d0"
+  },
+  {
+   "name": "hash: data/prompts/trip_n10.json",
+   "ok": true,
+   "detail": "aa4932a94b6b0439"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/commitpack-results.zip",
+   "ok": true,
+   "detail": "2c23efffb474407a"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/product-results.zip",
+   "ok": true,
+   "detail": "9039803e7a32fca6"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/trip-results.zip",
+   "ok": true,
+   "detail": "6ed60e3672226193"
+  },
+  {
+   "name": "hash: amend1.json input results/run-1/observed_diffs.npy",
+   "ok": true,
+   "detail": "3cd9ddcd438b9f5d"
+  },
+  {
+   "name": "hash: amend1.json input results/run-1/null_rates.npy",
+   "ok": true,
+   "detail": "fb09d6f6480559df"
+  },
+  {
+   "name": "hash: amend1.json input results/run-1/extension.json",
+   "ok": true,
+   "detail": "d21badf8a3d09f37"
+  },
+  {
+   "name": "settings: 10,000 draws, threshold -0.2, post hoc",
+   "ok": true,
+   "detail": "weights (10000, 3, 20)"
+  },
+  {
+   "name": "weights: non-negative integers summing to 20 within every task in every draw",
+   "ok": true,
+   "detail": "dtype int16, per-task sums [20]"
+  },
+  {
+   "name": "weights: mean 1 and variance near 19/20 (multinomial 20, 1/20)",
+   "ok": true,
+   "detail": "mean 1.000000, variance 0.9494"
+  },
+  {
+   "name": "weights: draws are distinct",
+   "ok": true,
+   "detail": "10000 distinct of 10000"
+  },
+  {
+   "name": "cells: run-1 observed_diffs.npy equals the diffs recomputed from the zips",
+   "ok": true,
+   "detail": "max dev 0"
+  },
+  {
+   "name": "cells: bern_rates.npy equals an exact binomial recomputation in every cell (1e-9)",
+   "ok": true,
+   "detail": "max dev 1.1e-15"
+  },
+  {
+   "name": "cells: Bernoulli rates lie in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cells: Monte Carlo spot check of the exact Bernoulli rates (300 cells, 40,000 draws, |z| < 5)",
+   "ok": true,
+   "detail": "worst |z| 2.85"
+  },
+  {
+   "name": "counts: regressed cells all/all",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 214, 'specified': 109, 'cells_per_type': 3600}, producer {'unspecified': 214, 'specified': 109, 'cells_per_type': 3600}"
+  },
+  {
+   "name": "counts: regressed cells all/llama",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 151, 'specified': 52, 'cells_per_type': 1800}, producer {'unspecified': 151, 'specified': 52, 'cells_per_type': 1800}"
+  },
+  {
+   "name": "counts: regressed cells all/gpt-4o",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 63, 'specified': 57, 'cells_per_type': 1800}, producer {'unspecified': 63, 'specified': 57, 'cells_per_type': 1800}"
+  },
+  {
+   "name": "counts: regressed cells held_out/all",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 85, 'specified': 48, 'cells_per_type': 2400}, producer {'unspecified': 85, 'specified': 48, 'cells_per_type': 2400}"
+  },
+  {
+   "name": "counts: regressed cells held_out/llama",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 71, 'specified': 16, 'cells_per_type': 1200}, producer {'unspecified': 71, 'specified': 16, 'cells_per_type': 1200}"
+  },
+  {
+   "name": "counts: regressed cells held_out/gpt-4o",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 14, 'specified': 32, 'cells_per_type': 1200}, producer {'unspecified': 14, 'specified': 32, 'cells_per_type': 1200}"
+  },
+  {
+   "name": "counts: regressed cells product/all",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 129, 'specified': 61, 'cells_per_type': 1200}, producer {'unspecified': 129, 'specified': 61, 'cells_per_type': 1200}"
+  },
+  {
+   "name": "counts: regressed cells product/llama",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 80, 'specified': 36, 'cells_per_type': 600}, producer {'unspecified': 80, 'specified': 36, 'cells_per_type': 600}"
+  },
+  {
+   "name": "counts: regressed cells product/gpt-4o",
+   "ok": true,
+   "detail": "recomputed {'unspecified': 49, 'specified': 25, 'cells_per_type': 600}, producer {'unspecified': 49, 'specified': 25, 'cells_per_type': 600}"
+  },
+  {
+   "name": "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+   "ok": true,
+   "detail": "max dev 2.22e-16"
+  },
+  {
+   "name": "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+   "ok": false,
+   "detail": "max dev 1.68e+05"
+  },
+  {
+   "name": "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+   "ok": false,
+   "detail": "max dev 0.123"
+  },
+  {
+   "name": "identity: pooled and family points equal run-1 extension.json (1e-12)",
+   "ok": true,
+   "detail": "max dev 8.67e-19"
+  },
+  {
+   "name": "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+   "ok": false,
+   "detail": "max dev 0.00125 at held_out/llama/excess_ratio"
+  },
+  {
+   "name": "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+   "ok": false,
+   "detail": "product/gpt-4o/excess_ratio producer [1.0421816541030562, 4.6201375928568815] validator [-2476326.8811361594, 4.62682978654223]; product/gpt-4o/bern_excess_ratio producer [1.0335901381553685, 4.514058488459618] validator [-169982.73233461461, 4.504163800372967]"
+  },
+  {
+   "name": "reading: A1 follows the pre-fixed rule from its interval",
+   "ok": true,
+   "detail": "[0.008464, 0.108728] -> lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates"
+  },
+  {
+   "name": "reading: A1 gives the same reading on the validator's own interval",
+   "ok": true,
+   "detail": "validator [0.008619, 0.106043]"
+  },
+  {
+   "name": "reading: I_bern follows the pre-fixed rule from its interval",
+   "ok": true,
+   "detail": "[0.008325, 0.108684] -> lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates"
+  },
+  {
+   "name": "reading: I_bern gives the same reading on the validator's own interval",
+   "ok": true,
+   "detail": "validator [0.008503, 0.106131]"
+  },
+  {
+   "name": "reading: agree flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A6: minimum detectable effect = 2.8 x width / 3.92",
+   "ok": true,
+   "detail": "{\"gpt-4o_excess_difference\": 0.03225878273809523, \"gpt-4o_raw_gap\": 0.03254960317460303}"
+  },
+  {
+   "name": "A7: G interval is run-1's sealed interval",
+   "ok": true,
+   "detail": "[0.00011315972222222227, 0.011361859722222223]"
+  },
+  {
+   "name": "A7: Primary endpoint text (H0 stands when the upper bound is at least M)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A7: Analysis plan text (straddling interval is inconclusive)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A7: H1 (upper bound below M)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: commitpack and trip weight rows swapped in boot_weights.npy",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "reorder: two cells swapped in bern_rates.npy",
+   "rejected": true,
+   "failed_checks": [
+    "cells: bern_rates.npy equals an exact binomial recomputation in every cell (1e-9)",
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "reorder: Llama and gpt-4o blocks swapped in amend1.json",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "identity: pooled and family points equal run-1 extension.json (1e-12)",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+    "A6: minimum detectable effect = 2.8 x width / 3.92"
+   ]
+  },
+  {
+   "name": "score change: A1 interaction point +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "score change: A1 lower bound moved below 0 (-0.01)",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+    "reading: A1 follows the pre-fixed rule from its interval"
+   ]
+  },
+  {
+   "name": "score change: held-out raw-gap lower bound set to 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "score change: one Bernoulli rate +0.01 where the exact rate is 0",
+   "rejected": true,
+   "failed_checks": [
+    "cells: bern_rates.npy equals an exact binomial recomputation in every cell (1e-9)",
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "score change: gpt-4o minimum detectable effect scaled by 0.9",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+    "A6: minimum detectable effect = 2.8 x width / 3.92"
+   ]
+  },
+  {
+   "name": "membership change: one requirement dropped from one bootstrap draw (task sums to 19)",
+   "rejected": true,
+   "failed_checks": [
+    "weights: non-negative integers summing to 20 within every task in every draw",
+    "weights: mean 1 and variance near 19/20 (multinomial 20, 1/20)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "membership change: one cell added to the held-out gpt-4o regressed count",
+   "rejected": true,
+   "failed_checks": [
+    "counts: regressed cells held_out/gpt-4o",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "membership change: trip pair gpt-4o 05-13 to 08-06 replaced by a Llama pair in both diff arrays",
+   "rejected": true,
+   "failed_checks": [
+    "counts: regressed cells all/all",
+    "counts: regressed cells all/gpt-4o",
+    "counts: regressed cells held_out/all",
+    "counts: regressed cells held_out/gpt-4o",
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "membership change: product stratum replaced by the held-out stratum",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "label flip: one regressed unspecified requirement-prompt cell relabelled specified",
+   "rejected": true,
+   "failed_checks": [
+    "counts: regressed cells all/all",
+    "counts: regressed cells all/llama",
+    "counts: regressed cells all/gpt-4o",
+    "counts: regressed cells product/all",
+    "counts: regressed cells product/llama",
+    "counts: regressed cells product/gpt-4o",
+    "identity: every point value in amend1.json equals the saved arrays (1e-12)",
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)"
+   ]
+  },
+  {
+   "name": "label flip: A1 reading set to withdrawn",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+    "reading: A1 follows the pre-fixed rule from its interval",
+    "reading: A1 gives the same reading on the validator's own interval",
+    "reading: agree flag"
+   ]
+  },
+  {
+   "name": "label flip: A7 H1_supported set to true",
+   "rejected": true,
+   "failed_checks": [
+    "identity: every interval bound equals the percentile of the saved weights (342 bounds, 1e-12)",
+    "identity: finite shares and shares of draws at or below 0 equal the saved weights",
+    "independent: every point within 0.0002 of the recomputation from the zips (exact references)",
+    "independent: every interval bound within 4 Monte Carlo SD (+0.0004) of a 10,000-draw bootstrap on another stream (171 intervals)",
+    "A7: H1 (upper bound below M)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.05310498551316639,
+  "primary_endpoint_name": "A1 interaction I: Llama excess difference minus gpt-4o excess difference at -0.2, exact label-exchange reference, proportion",
+  "primary_ci95_validator_stream": [
+   0.008619138568579482,
+   0.10604286048272034
+  ],
+  "blocks": {
+   "all": {
+    "all/observed_unspecified": {
+     "point": 0.059444444444444446,
+     "ci95": [
+      0.030833333333333334,
+      0.09194444444444444
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/observed_specified": {
+     "point": 0.03027777777777778,
+     "ci95": [
+      0.009166666666666667,
+      0.057777777777777775
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/raw_gap": {
+     "point": 0.029166666666666667,
+     "ci95": [
+      0.008611111111111111,
+      0.05222916666666657
+     ],
+     "share_of_draws_le_0": 0.0019
+    },
+    "all/raw_ratio": {
+     "point": 1.963302752293578,
+     "ci95": [
+      1.2244865253793826,
+      4.718836805555554
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_unspecified": {
+     "point": 0.00490424573441723,
+     "ci95": [
+      0.0005198847736083528,
+      0.01176924342844464
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_specified": {
+     "point": 0.00039019909178010433,
+     "ci95": [
+      0.00019979316957404993,
+      0.000612591792945697
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_gap": {
+     "point": 0.004514046642637126,
+     "ci95": [
+      0.00012212581556296888,
+      0.01141093259456168
+     ],
+     "share_of_draws_le_0": 0.0071
+    },
+    "all/excess_unspecified": {
+     "point": 0.054540198710027216,
+     "ci95": [
+      0.026069453672290226,
+      0.08684684804948507
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "all/excess_specified": {
+     "point": 0.029887578685997673,
+     "ci95": [
+      0.00888366865951794,
+      0.05714624713945822
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/excess_difference": {
+     "point": 0.024652620024029542,
+     "ci95": [
+      0.00401983602420553,
+      0.04822634203750324
+     ],
+     "share_of_draws_le_0": 0.0092
+    },
+    "all/excess_ratio": {
+     "point": 1.8248450061155101,
+     "ci95": [
+      1.1073839730432724,
+      4.3457571974113645
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "all/bern_unspecified": {
+     "point": 0.0045671959622445475,
+     "ci95": [
+      0.0014443257037770813,
+      0.008652233218225695
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_specified": {
+     "point": 0.0004629004777868876,
+     "ci95": [
+      0.0002276584773797616,
+      0.0007659870721206816
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_gap": {
+     "point": 0.00410429548445766,
+     "ci95": [
+      0.0010349041274020016,
+      0.008156343864497255
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_excess_unspecified": {
+     "point": 0.054877248482199895,
+     "ci95": [
+      0.02659674573460284,
+      0.08732533366538281
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_excess_specified": {
+     "point": 0.02981487729999089,
+     "ci95": [
+      0.0086940750603524,
+      0.05719511525056902
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_excess_difference": {
+     "point": 0.025062371182209005,
+     "ci95": [
+      0.004941897834598676,
+      0.04798772761342727
+     ],
+     "share_of_draws_le_0": 0.0066
+    },
+    "all/bern_excess_ratio": {
+     "point": 1.8405995077570438,
+     "ci95": [
+      1.130904820945175,
+      4.409068386685695
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/observed_unspecified": {
+     "point": 0.08388888888888889,
+     "ci95": [
+      0.04,
+      0.135
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/observed_specified": {
+     "point": 0.028888888888888888,
+     "ci95": [
+      0.009444444444444445,
+      0.05444444444444444
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/raw_gap": {
+     "point": 0.055,
+     "ci95": [
+      0.017222222222222222,
+      0.09888888888888889
+     ],
+     "share_of_draws_le_0": 0.0011
+    },
+    "llama/raw_ratio": {
+     "point": 2.9038461538461537,
+     "ci95": [
+      1.4911973684210524,
+      7.0672727272727185
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_unspecified": {
+     "point": 0.004307615244537562,
+     "ci95": [
+      0.0005327591528599781,
+      0.010333781505819711
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_specified": {
+     "point": 0.000512728025150299,
+     "ci95": [
+      0.0002604443257519983,
+      0.0008067464498505786
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_gap": {
+     "point": 0.003794887219387263,
+     "ci95": [
+      -1.4182080753701271e-05,
+      0.009816221651155494
+     ],
+     "share_of_draws_le_0": 0.0271
+    },
+    "llama/excess_unspecified": {
+     "point": 0.07958127364435133,
+     "ci95": [
+      0.035641262916671336,
+      0.1305977030171541
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "llama/excess_specified": {
+     "point": 0.02837616086373859,
+     "ci95": [
+      0.0090492744656964,
+      0.053874976611748185
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/excess_difference": {
+     "point": 0.05120511278061274,
+     "ci95": [
+      0.013317430333281668,
+      0.09482831394511115
+     ],
+     "share_of_draws_le_0": 0.0027
+    },
+    "llama/excess_ratio": {
+     "point": 2.804511647170949,
+     "ci95": [
+      1.403425233799933,
+      6.988978684486476
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "llama/bern_unspecified": {
+     "point": 0.00400919588222178,
+     "ci95": [
+      0.00152634262195384,
+      0.007283717389536718
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_specified": {
+     "point": 0.0006034089711156463,
+     "ci95": [
+      0.0003054417988561616,
+      0.0009528942242691611
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_gap": {
+     "point": 0.0034057869111061337,
+     "ci95": [
+      0.0009676537894206623,
+      0.006565658882048422
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "llama/bern_excess_unspecified": {
+     "point": 0.07987969300666711,
+     "ci95": [
+      0.03600057194521049,
+      0.13107401454773454
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "llama/bern_excess_specified": {
+     "point": 0.02828547991777324,
+     "ci95": [
+      0.008852987052507526,
+      0.05399734660531119
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_excess_difference": {
+     "point": 0.05159421308889387,
+     "ci95": [
+      0.014047540969218073,
+      0.09505785745283689
+     ],
+     "share_of_draws_le_0": 0.0026
+    },
+    "llama/bern_excess_ratio": {
+     "point": 2.824052950095944,
+     "ci95": [
+      1.4260148068087486,
+      7.071544114968504
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "gpt-4o/observed_unspecified": {
+     "point": 0.035,
+     "ci95": [
+      0.015,
+      0.058888888888888886
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/observed_specified": {
+     "point": 0.03166666666666667,
+     "ci95": [
+      0.007222222222222222,
+      0.06388888888888888
+     ],
+     "share_of_draws_le_0": 0.0002
+    },
+    "gpt-4o/raw_gap": {
+     "point": 0.003333333333333334,
+     "ci95": [
+      -0.020555555555555556,
+      0.025
+     ],
+     "share_of_draws_le_0": 0.3819
+    },
+    "gpt-4o/raw_ratio": {
+     "point": 1.105263157894737,
+     "ci95": [
+      0.5797101449275363,
+      3.4166666666666665
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_unspecified": {
+     "point": 0.005500876224296898,
+     "ci95": [
+      0.00048692616622877434,
+      0.01317971075980216
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_specified": {
+     "point": 0.0002676701584099097,
+     "ci95": [
+      0.00010025911815567557,
+      0.00046526411267097494
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_gap": {
+     "point": 0.005233206065886988,
+     "ci95": [
+      0.00022480283176207962,
+      0.012894162607739824
+     ],
+     "share_of_draws_le_0": 0.0019
+    },
+    "gpt-4o/excess_unspecified": {
+     "point": 0.029499123775703105,
+     "ci95": [
+      0.009994825200725352,
+      0.053249431168364725
+     ],
+     "share_of_draws_le_0": 0.0005
+    },
+    "gpt-4o/excess_specified": {
+     "point": 0.03139899650825676,
+     "ci95": [
+      0.007067809495678336,
+      0.0634491356764292
+     ],
+     "share_of_draws_le_0": 0.0002
+    },
+    "gpt-4o/excess_difference": {
+     "point": -0.001899872732553657,
+     "ci95": [
+      -0.025228896352499267,
+      0.01950963731770322
+     ],
+     "share_of_draws_le_0": 0.5507
+    },
+    "gpt-4o/excess_ratio": {
+     "point": 0.9394925652463427,
+     "ci95": [
+      0.4414626182090878,
+      2.8115105665294537
+     ],
+     "share_of_draws_le_0": 0.0007
+    },
+    "gpt-4o/bern_unspecified": {
+     "point": 0.0051251960422673175,
+     "ci95": [
+      0.0013376121669115496,
+      0.010156214020616776
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_specified": {
+     "point": 0.000322391984458129,
+     "ci95": [
+      0.00011400683944544899,
+      0.0006270137944984773
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_gap": {
+     "point": 0.004802804057809189,
+     "ci95": [
+      0.0010407960753557378,
+      0.009840900390509237
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_excess_unspecified": {
+     "point": 0.029874803957732687,
+     "ci95": [
+      0.010655955748983988,
+      0.05352721676751512
+     ],
+     "share_of_draws_le_0": 0.0003
+    },
+    "gpt-4o/bern_excess_specified": {
+     "point": 0.03134427468220854,
+     "ci95": [
+      0.006893377745311201,
+      0.06353157778401558
+     ],
+     "share_of_draws_le_0": 0.0002
+    },
+    "gpt-4o/bern_excess_difference": {
+     "point": -0.0014694707244758513,
+     "ci95": [
+      -0.024448214284758938,
+      0.01962073099436686
+     ],
+     "share_of_draws_le_0": 0.534
+    },
+    "gpt-4o/bern_excess_ratio": {
+     "point": 0.9531183688448869,
+     "ci95": [
+      0.4615374602138218,
+      2.8609425902930794
+     ],
+     "share_of_draws_le_0": 0.0005
+    },
+    "int/I_excess": {
+     "point": 0.05310498551316639,
+     "ci95": [
+      0.008619138568579482,
+      0.10604286048272034
+     ],
+     "share_of_draws_le_0": 0.0068
+    },
+    "int/D_raw": {
+     "point": 0.051666666666666666,
+     "ci95": [
+      0.00722222222222222,
+      0.105
+     ],
+     "share_of_draws_le_0": 0.0098
+    },
+    "int/I_bern": {
+     "point": 0.05306368381336972,
+     "ci95": [
+      0.008502753160963751,
+      0.1061310935732538
+     ],
+     "share_of_draws_le_0": 0.0072
+    }
+   },
+   "held_out": {
+    "all/observed_unspecified": {
+     "point": 0.035416666666666666,
+     "ci95": [
+      0.009583333333333333,
+      0.06791666666666667
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/observed_specified": {
+     "point": 0.02,
+     "ci95": [
+      0.004166666666666667,
+      0.04417708333333318
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "all/raw_gap": {
+     "point": 0.015416666666666665,
+     "ci95": [
+      -0.0041666666666666675,
+      0.03916666666666667
+     ],
+     "share_of_draws_le_0": 0.0804
+    },
+    "all/raw_ratio": {
+     "point": 1.7708333333333333,
+     "ci95": [
+      0.7700707338638374,
+      6.468333333333308
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_unspecified": {
+     "point": 0.006999543136889544,
+     "ci95": [
+      0.00045371405978872765,
+      0.017342880295952864
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_specified": {
+     "point": 0.0004232039582950297,
+     "ci95": [
+      0.00020988318635486127,
+      0.0006677178568793889
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_gap": {
+     "point": 0.006576339178594515,
+     "ci95": [
+      1.400067190643885e-05,
+      0.016926514989187864
+     ],
+     "share_of_draws_le_0": 0.0227
+    },
+    "all/excess_unspecified": {
+     "point": 0.02841712352977712,
+     "ci95": [
+      0.0019769430457387905,
+      0.0613616038324824
+     ],
+     "share_of_draws_le_0": 0.0136
+    },
+    "all/excess_specified": {
+     "point": 0.01957679604170497,
+     "ci95": [
+      0.003924348540041271,
+      0.04384154337923524
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "all/excess_difference": {
+     "point": 0.00884032748807215,
+     "ci95": [
+      -0.011339744637701587,
+      0.03339982753495098
+     ],
+     "share_of_draws_le_0": 0.2284
+    },
+    "all/excess_ratio": {
+     "point": 1.4515717214011612,
+     "ci95": [
+      0.20580245749851114,
+      5.644507620425132
+     ],
+     "share_of_draws_le_0": 0.0137
+    },
+    "all/bern_unspecified": {
+     "point": 0.005807156245447454,
+     "ci95": [
+      0.0013010603412983118,
+      0.011863941248397356
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_specified": {
+     "point": 0.0006415410616510166,
+     "ci95": [
+      0.000292689226424726,
+      0.0010898290887611122
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_gap": {
+     "point": 0.005165615183796437,
+     "ci95": [
+      0.0007365392688850719,
+      0.011185790036612573
+     ],
+     "share_of_draws_le_0": 0.0002
+    },
+    "all/bern_excess_unspecified": {
+     "point": 0.02960951042121921,
+     "ci95": [
+      0.003577524830970836,
+      0.06249757823077959
+     ],
+     "share_of_draws_le_0": 0.0068
+    },
+    "all/bern_excess_specified": {
+     "point": 0.019358458938348984,
+     "ci95": [
+      0.0036951472412198824,
+      0.04374503292968467
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "all/bern_excess_difference": {
+     "point": 0.010251051482870227,
+     "ci95": [
+      -0.00906390219246908,
+      0.03412506382145293
+     ],
+     "share_of_draws_le_0": 0.1823
+    },
+    "all/bern_excess_ratio": {
+     "point": 1.5295386123201655,
+     "ci95": [
+      0.39039183131199573,
+      6.1479499619733735
+     ],
+     "share_of_draws_le_0": 0.0069
+    },
+    "llama/observed_unspecified": {
+     "point": 0.059166666666666666,
+     "ci95": [
+      0.011666666666666667,
+      0.11666666666666667
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/observed_specified": {
+     "point": 0.013333333333333334,
+     "ci95": [
+      0.0033333333333333335,
+      0.02666666666666667
+     ],
+     "share_of_draws_le_0": 0.0003
+    },
+    "llama/raw_gap": {
+     "point": 0.04583333333333333,
+     "ci95": [
+      0.0024999999999999988,
+      0.09833333333333334
+     ],
+     "share_of_draws_le_0": 0.0202
+    },
+    "llama/raw_ratio": {
+     "point": 4.4375,
+     "ci95": [
+      1.2,
+      15.0
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_unspecified": {
+     "point": 0.006105917945445572,
+     "ci95": [
+      0.00048619815359363767,
+      0.015131465608276315
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_specified": {
+     "point": 0.0005611273153561988,
+     "ci95": [
+      0.0002706812211937214,
+      0.0008882143505566456
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_gap": {
+     "point": 0.005544790630089374,
+     "ci95": [
+      -0.00013249767085705066,
+      0.01462144696168591
+     ],
+     "share_of_draws_le_0": 0.0443
+    },
+    "llama/excess_unspecified": {
+     "point": 0.053060748721221095,
+     "ci95": [
+      0.005461862573293292,
+      0.11113830449834422
+     ],
+     "share_of_draws_le_0": 0.0098
+    },
+    "llama/excess_specified": {
+     "point": 0.012772206017977135,
+     "ci95": [
+      0.002849942975200631,
+      0.026431986612196787
+     ],
+     "share_of_draws_le_0": 0.0003
+    },
+    "llama/excess_difference": {
+     "point": 0.04028854270324396,
+     "ci95": [
+      -0.003721707368104272,
+      0.09345849773799934
+     ],
+     "share_of_draws_le_0": 0.0387
+    },
+    "llama/excess_ratio": {
+     "point": 4.154391860461461,
+     "ci95": [
+      0.6192103087585957,
+      15.545576687457054
+     ],
+     "share_of_draws_le_0": 0.0101
+    },
+    "llama/bern_unspecified": {
+     "point": 0.004918061620585564,
+     "ci95": [
+      0.0013560102185627017,
+      0.009726794455051714
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_specified": {
+     "point": 0.0008411250296313353,
+     "ci95": [
+      0.0003972073908568513,
+      0.0013589669272763393
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_gap": {
+     "point": 0.004076936590954229,
+     "ci95": [
+      0.0006165775265970652,
+      0.00868437123723427
+     ],
+     "share_of_draws_le_0": 0.002
+    },
+    "llama/bern_excess_unspecified": {
+     "point": 0.0542486050460811,
+     "ci95": [
+      0.006599532268595453,
+      0.11215664049255818
+     ],
+     "share_of_draws_le_0": 0.006
+    },
+    "llama/bern_excess_specified": {
+     "point": 0.012492208303701999,
+     "ci95": [
+      0.0025330875855586665,
+      0.026198765500244223
+     ],
+     "share_of_draws_le_0": 0.001
+    },
+    "llama/bern_excess_difference": {
+     "point": 0.041756396742379104,
+     "ci95": [
+      -0.0019332094543229907,
+      0.09447227173918107
+     ],
+     "share_of_draws_le_0": 0.0305
+    },
+    "llama/bern_excess_ratio": {
+     "point": 4.342595298383299,
+     "ci95": [
+      0.756166406701738,
+      17.087193493743598
+     ],
+     "share_of_draws_le_0": 0.007
+    },
+    "gpt-4o/observed_unspecified": {
+     "point": 0.011666666666666667,
+     "ci95": [
+      0.0025,
+      0.024166666666666666
+     ],
+     "share_of_draws_le_0": 0.0014
+    },
+    "gpt-4o/observed_specified": {
+     "point": 0.02666666666666667,
+     "ci95": [
+      0.0025,
+      0.06416666666666666
+     ],
+     "share_of_draws_le_0": 0.0012
+    },
+    "gpt-4o/raw_gap": {
+     "point": -0.015000000000000001,
+     "ci95": [
+      -0.04583333333333332,
+      0.006666666666666667
+     ],
+     "share_of_draws_le_0": 0.8734
+    },
+    "gpt-4o/raw_ratio": {
+     "point": 0.4375,
+     "ci95": [
+      0.17142857142857143,
+      3.0
+     ],
+     "share_of_draws_le_0": 0.001301561874249099
+    },
+    "gpt-4o/noise_unspecified": {
+     "point": 0.007893168328333517,
+     "ci95": [
+      0.00040874121023728316,
+      0.01940592678416616
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_specified": {
+     "point": 0.00028528060123386066,
+     "ci95": [
+      8.424710627281646e-05,
+      0.0005330666000385667
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_gap": {
+     "point": 0.007607887727099656,
+     "ci95": [
+      0.00011750462232205507,
+      0.01915836588576261
+     ],
+     "share_of_draws_le_0": 0.0121
+    },
+    "gpt-4o/excess_unspecified": {
+     "point": 0.00377349833833315,
+     "ci95": [
+      -0.00463376872341563,
+      0.014394713381188026
+     ],
+     "share_of_draws_le_0": 0.2211
+    },
+    "gpt-4o/excess_specified": {
+     "point": 0.026381386065432808,
+     "ci95": [
+      0.0023908984494729886,
+      0.06373587950156678
+     ],
+     "share_of_draws_le_0": 0.0012
+    },
+    "gpt-4o/excess_difference": {
+     "point": -0.02260788772709966,
+     "ci95": [
+      -0.052536485875870384,
+      -0.0012172140887539249
+     ],
+     "share_of_draws_le_0": 0.9835
+    },
+    "gpt-4o/excess_ratio": {
+     "point": 0.14303639425820452,
+     "ci95": [
+      -0.6732694478439504,
+      0.6830389359771473
+     ],
+     "share_of_draws_le_0": 0.2215
+    },
+    "gpt-4o/bern_unspecified": {
+     "point": 0.006696250870309342,
+     "ci95": [
+      0.001180559560540145,
+      0.014213903282296294
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_specified": {
+     "point": 0.0004419570936706979,
+     "ci95": [
+      0.000136708726491889,
+      0.000891297834260354
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_gap": {
+     "point": 0.006254293776638644,
+     "ci95": [
+      0.0007939367656801152,
+      0.013809731137727068
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_excess_unspecified": {
+     "point": 0.004970415796357325,
+     "ci95": [
+      -0.002665904923232047,
+      0.015200628827601497
+     ],
+     "share_of_draws_le_0": 0.1342
+    },
+    "gpt-4o/bern_excess_specified": {
+     "point": 0.02622470957299597,
+     "ci95": [
+      0.0022362381101878543,
+      0.06379217251524695
+     ],
+     "share_of_draws_le_0": 0.0013
+    },
+    "gpt-4o/bern_excess_difference": {
+     "point": -0.021254293776638643,
+     "ci95": [
+      -0.05127614967104557,
+      -0.00014782353590669705
+     ],
+     "share_of_draws_le_0": 0.9769
+    },
+    "gpt-4o/bern_excess_ratio": {
+     "point": 0.18953177660642034,
+     "ci95": [
+      -0.3619223167275396,
+      0.9308046514448997
+     ],
+     "share_of_draws_le_0": 0.1347
+    },
+    "int/I_excess": {
+     "point": 0.06289643043034363,
+     "ci95": [
+      0.006335897396268184,
+      0.13440887855383282
+     ],
+     "share_of_draws_le_0": 0.0102
+    },
+    "int/D_raw": {
+     "point": 0.06083333333333333,
+     "ci95": [
+      0.0041666666666666675,
+      0.1325
+     ],
+     "share_of_draws_le_0": 0.0143
+    },
+    "int/I_bern": {
+     "point": 0.06301069051901775,
+     "ci95": [
+      0.006295569180714291,
+      0.1348409818001141
+     ],
+     "share_of_draws_le_0": 0.0101
+    }
+   },
+   "product": {
+    "all/observed_unspecified": {
+     "point": 0.1075,
+     "ci95": [
+      0.04083333333333333,
+      0.18085416666666637
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/observed_specified": {
+     "point": 0.050833333333333335,
+     "ci95": [
+      0.0033333333333333335,
+      0.11916666666666667
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "all/raw_gap": {
+     "point": 0.056666666666666664,
+     "ci95": [
+      0.010833333333333334,
+      0.10752083333333304
+     ],
+     "share_of_draws_le_0": 0.0055
+    },
+    "all/raw_ratio": {
+     "point": 2.1147540983606556,
+     "ci95": [
+      1.153846153846154,
+      15.301666666666643
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_unspecified": {
+     "point": 0.0007136509294726015,
+     "ci95": [
+      0.0002151045814693054,
+      0.0013303751936761862
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_specified": {
+     "point": 0.0003241893587502537,
+     "ci95": [
+      2.5434201264336784e-06,
+      0.0008282832518135653
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/noise_gap": {
+     "point": 0.00038946157072234776,
+     "ci95": [
+      -0.0001192177210922073,
+      0.0010516073795645872
+     ],
+     "share_of_draws_le_0": 0.0862
+    },
+    "all/excess_unspecified": {
+     "point": 0.10678634907052739,
+     "ci95": [
+      0.040590408448437365,
+      0.18025744904178592
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/excess_specified": {
+     "point": 0.05050914397458308,
+     "ci95": [
+      0.003331340047652096,
+      0.11838882998327442
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "all/excess_difference": {
+     "point": 0.05627720509594431,
+     "ci95": [
+      0.010834469589251773,
+      0.10713847680099044
+     ],
+     "share_of_draws_le_0": 0.005
+    },
+    "all/excess_ratio": {
+     "point": 2.1141983543467653,
+     "ci95": [
+      1.13136040241741,
+      15.161238991037969
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "all/bern_unspecified": {
+     "point": 0.0020872753958387385,
+     "ci95": [
+      0.00028358472900832617,
+      0.00458055763728888
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_specified": {
+     "point": 0.00010561931005862955,
+     "ci95": [
+      5.844796718864872e-06,
+      0.0002501087069950868
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_gap": {
+     "point": 0.0019816560857801088,
+     "ci95": [
+      0.00016047215176871008,
+      0.004488815200088662
+     ],
+     "share_of_draws_le_0": 0.0005
+    },
+    "all/bern_excess_unspecified": {
+     "point": 0.10541272460416126,
+     "ci95": [
+      0.03973769740828723,
+      0.17939413789081846
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "all/bern_excess_specified": {
+     "point": 0.0507277140232747,
+     "ci95": [
+      0.0033280143212142187,
+      0.11892382641723596
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "all/bern_excess_difference": {
+     "point": 0.05468501058088656,
+     "ci95": [
+      0.009816089714633672,
+      0.10516080298597626
+     ],
+     "share_of_draws_le_0": 0.0061
+    },
+    "all/bern_excess_ratio": {
+     "point": 2.0780105438182406,
+     "ci95": [
+      1.1147866433933011,
+      14.74936925553893
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "llama/observed_unspecified": {
+     "point": 0.13333333333333333,
+     "ci95": [
+      0.04666666666666667,
+      0.23666666666666666
+     ],
+     "share_of_draws_le_0": 0.0011
+    },
+    "llama/observed_specified": {
+     "point": 0.06,
+     "ci95": [
+      0.006666666666666667,
+      0.13333333333333333
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "llama/raw_gap": {
+     "point": 0.07333333333333333,
+     "ci95": [
+      0.006666666666666668,
+      0.15333333333333332
+     ],
+     "share_of_draws_le_0": 0.0144
+    },
+    "llama/raw_ratio": {
+     "point": 2.2222222222222223,
+     "ci95": [
+      1.096774193548387,
+      9.2
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_unspecified": {
+     "point": 0.0007110098427215428,
+     "ci95": [
+      0.00017373200066100696,
+      0.0013785930322198934
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/noise_specified": {
+     "point": 0.00041592944473849944,
+     "ci95": [
+      5.086840252867357e-06,
+      0.0010821480645933663
+     ],
+     "share_of_draws_le_0": 0.0002
+    },
+    "llama/noise_gap": {
+     "point": 0.00029508039798304336,
+     "ci95": [
+      -0.0003766689440800412,
+      0.0010681985200093446
+     ],
+     "share_of_draws_le_0": 0.2182
+    },
+    "llama/excess_unspecified": {
+     "point": 0.1326223234906118,
+     "ci95": [
+      0.045934094210636024,
+      0.23550618335582335
+     ],
+     "share_of_draws_le_0": 0.0011
+    },
+    "llama/excess_specified": {
+     "point": 0.0595840705552615,
+     "ci95": [
+      0.006662680235306956,
+      0.13236634322077587
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "llama/excess_difference": {
+     "point": 0.0730382529353503,
+     "ci95": [
+      0.006580051938971447,
+      0.1529045393101442
+     ],
+     "share_of_draws_le_0": 0.013
+    },
+    "llama/excess_ratio": {
+     "point": 2.225801665692018,
+     "ci95": [
+      1.084141596983062,
+      9.149675652878958
+     ],
+     "share_of_draws_le_0": 0.0028005601120224045
+    },
+    "llama/bern_unspecified": {
+     "point": 0.0021914644054942096,
+     "ci95": [
+      0.00031409155441237653,
+      0.004704040798443229
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_specified": {
+     "point": 0.0001279768540842679,
+     "ci95": [
+      1.1045651074606483e-05,
+      0.0002934773951682511
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "llama/bern_gap": {
+     "point": 0.0020634875514099417,
+     "ci95": [
+      0.00016394585567326,
+      0.0045920794539419255
+     ],
+     "share_of_draws_le_0": 0.0023
+    },
+    "llama/bern_excess_unspecified": {
+     "point": 0.13114186892783913,
+     "ci95": [
+      0.04354493875356861,
+      0.23355422603309917
+     ],
+     "share_of_draws_le_0": 0.0011
+    },
+    "llama/bern_excess_specified": {
+     "point": 0.05987202314591573,
+     "ci95": [
+      0.006656429773579138,
+      0.13305537731793296
+     ],
+     "share_of_draws_le_0": 0.0041
+    },
+    "llama/bern_excess_difference": {
+     "point": 0.07126984578192341,
+     "ci95": [
+      0.005437881647067702,
+      0.15137689750139444
+     ],
+     "share_of_draws_le_0": 0.0154
+    },
+    "llama/bern_excess_ratio": {
+     "point": 2.1903697593152938,
+     "ci95": [
+      1.0626006198631213,
+      8.966474033114906
+     ],
+     "share_of_draws_le_0": 0.003
+    },
+    "gpt-4o/observed_unspecified": {
+     "point": 0.08166666666666667,
+     "ci95": [
+      0.025,
+      0.15
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "gpt-4o/observed_specified": {
+     "point": 0.041666666666666664,
+     "ci95": [
+      0.0,
+      0.10666666666666667
+     ],
+     "share_of_draws_le_0": 0.123
+    },
+    "gpt-4o/raw_gap": {
+     "point": 0.04,
+     "ci95": [
+      0.003333333333333327,
+      0.085
+     ],
+     "share_of_draws_le_0": 0.0169
+    },
+    "gpt-4o/raw_ratio": {
+     "point": 1.96,
+     "ci95": [
+      1.0384615384615385,
+      4.7272727272727275
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_unspecified": {
+     "point": 0.0007162920162236602,
+     "ci95": [
+      0.00021164496568666858,
+      0.0013449562130633723
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/noise_specified": {
+     "point": 0.00023244927276200788,
+     "ci95": [
+      0.0,
+      0.000583105108270906
+     ],
+     "share_of_draws_le_0": 0.0378
+    },
+    "gpt-4o/noise_gap": {
+     "point": 0.00048384274346165233,
+     "ci95": [
+      2.5209661507775154e-05,
+      0.0010892461639950407
+     ],
+     "share_of_draws_le_0": 0.0144
+    },
+    "gpt-4o/excess_unspecified": {
+     "point": 0.08095037465044301,
+     "ci95": [
+      0.024759750726751118,
+      0.14909171433369137
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "gpt-4o/excess_specified": {
+     "point": 0.041434217393904654,
+     "ci95": [
+      -3.3179918924967447e-08,
+      0.10608757518100592
+     ],
+     "share_of_draws_le_0": 0.123
+    },
+    "gpt-4o/excess_difference": {
+     "point": 0.039516157256538356,
+     "ci95": [
+      0.0030957565337132653,
+      0.08406844404167367
+     ],
+     "share_of_draws_le_0": 0.0169
+    },
+    "gpt-4o/excess_ratio": {
+     "point": 1.953708305405366,
+     "ci95": [
+      -2476326.8811361594,
+      4.62682978654223
+     ],
+     "share_of_draws_le_0": 0.08854707960922885
+    },
+    "gpt-4o/bern_unspecified": {
+     "point": 0.001983086386183267,
+     "ci95": [
+      0.00023269407602914455,
+      0.004511891332863299
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_specified": {
+     "point": 8.326176603299122e-05,
+     "ci95": [
+      1.8655272805374353e-07,
+      0.00020890927420313078
+     ],
+     "share_of_draws_le_0": 0.0
+    },
+    "gpt-4o/bern_gap": {
+     "point": 0.0018998246201502758,
+     "ci95": [
+      0.0001407546539747774,
+      0.004443349360780272
+     ],
+     "share_of_draws_le_0": 0.0007
+    },
+    "gpt-4o/bern_excess_unspecified": {
+     "point": 0.0796835802804834,
+     "ci95": [
+      0.02400928172179002,
+      0.14759569833471073
+     ],
+     "share_of_draws_le_0": 0.0001
+    },
+    "gpt-4o/bern_excess_specified": {
+     "point": 0.041583404900633676,
+     "ci95": [
+      -7.875590279221822e-07,
+      0.10645733244152533
+     ],
+     "share_of_draws_le_0": 0.123
+    },
+    "gpt-4o/bern_excess_difference": {
+     "point": 0.03810017537984973,
+     "ci95": [
+      0.00211118097091035,
+      0.08144984459475574
+     ],
+     "share_of_draws_le_0": 0.0175
+    },
+    "gpt-4o/bern_excess_ratio": {
+     "point": 1.9162351055882183,
+     "ci95": [
+      -169982.73233461461,
+      4.504163800372967
+     ],
+     "share_of_draws_le_0": 0.1229
+    },
+    "int/I_excess": {
+     "point": 0.03352209567881194,
+     "ci95": [
+      -0.029346856539610056,
+      0.10867295447298607
+     ],
+     "share_of_draws_le_0": 0.1746
+    },
+    "int/D_raw": {
+     "point": 0.03333333333333333,
+     "ci95": [
+      -0.03,
+      0.10833333333333335
+     ],
+     "share_of_draws_le_0": 0.1825
+    },
+    "int/I_bern": {
+     "point": 0.033169670402073685,
+     "ci95": [
+      -0.029617510673835674,
+      0.10860573331713733
+     ],
+     "share_of_draws_le_0": 0.1813
+    }
+   }
+  },
+  "bernoulli_float_vs_rational": {
+   "cells_where_float_and_rational_comparison_differ": 1454,
+   "max_abs_difference": 0.0022000130916399498,
+   "bern_gap_float": 0.00410429548445766,
+   "bern_gap_strict_rational": 0.004097382611487727,
+   "note": "AMENDMENT-1 says 'below -0.2'; the producer and this validator use the float comparison, as the paper's notebook does for the observed diffs; the strict rational version is recorded here for reference."
+  }
+ },
+ "notes": [
+  "Layer 1 recomputes every amend1.json number from the producer's saved arrays and bootstrap weights; layer 2 recomputes from the zips with exact label-exchange rates (no permutation sampling), an exact binomial Bernoulli reference and a separate 10,000-draw bootstrap (stream 99215001, multinomial weights).",
+  "Interval tolerance is 4 Monte Carlo SD of each bound, estimated from 30 replicate 4,000-draw bootstraps, plus 0.0004 for the gap between Monte Carlo and exact label-exchange rates.",
+  "The interval covers resampling of requirements given the released outputs; it does not cover output-sampling uncertainty."
+ ]
+}

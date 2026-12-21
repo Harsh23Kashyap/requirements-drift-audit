@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>What Prompts Don't Say, reproduced: drops by model family</title>
+  <meta name="description" content="The regression count in What Prompts Don't Say, rebuilt from released outputs, with a label-exchange reference and a Llama and gpt-4o comparison.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="tech">
+  <meta name="theme-color" content="#fcfaf8">
+  <meta property="og:title" content="What Prompts Don't Say, reproduced">
+  <meta property="og:description" content="The paper's count of requirements that drop after model updates, rebuilt from released outputs and split by model family.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- canonical link waits for the published address -->
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__row">
+      <a class="skip" href="#main">Skip to content</a>
+      <a class="brand" href="#top" aria-label="Unsaid requirements, back to the top">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="10" y="3" width="5" height="5" rx="1"/><rect x="17" y="3" width="5" height="5" rx="1" class="brand__hit"/><rect x="3" y="10" width="5" height="5" rx="1"/><rect x="10" y="10" width="5" height="5" rx="1" class="brand__hit"/><rect x="17" y="10" width="5" height="5" rx="1"/><rect x="3" y="17" width="5" height="5" rx="1"/><rect x="10" y="17" width="5" height="5" rx="1"/><rect x="17" y="17" width="5" height="5" rx="1"/></svg>
+        <span class="brand__name">Unsaid requirements</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#paper">Paper</a>
+        <a href="#reference">Reference</a>
+        <a href="#families">Families</a>
+        <a href="#tasks">Tasks</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn btn--secondary btn--icon" id="theme" type="button" aria-pressed="false" aria-label="Dark theme"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+        <a class="btn btn--primary nav__cta" href="#inspect">Inspect a requirement</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" data-enter>
+      <div class="wrap">
+       <div class="hero-text hero__grid">
+        <div class="hero__copy">
+          <h1>What breaks when a model changes?</h1>
+          <p class="lead">When a model is updated, how often does a requirement the prompt never states fall by more than 20 points? Yang and co-authors counted 214 of 3,600 such cells, against 109 of 3,600 for requirements the prompt does state.</p>
+          <p class="hero__fact">We rebuilt both counts exactly from the released outputs. Resampling the 60 requirements, the paper's gap is 2.92 points (95% interval 0.83 to 5.25).</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#inspect">Inspect a requirement</a>
+            <a class="btn btn--secondary" href="#reference">Read the method</a>
+          </div>
+        </div>
+        <div class="hero__evidence">
+          <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading the released verdicts</p>
+          <div id="error" class="error" hidden>
+            <p>The saved results could not be loaded. Check the connection and press Retry; nothing on this page needs an account.</p>
+            <button id="retry" class="btn btn--secondary" type="button"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Retry</button>
+          </div>
+          <article class="panel saved" data-ui id="saved" aria-labelledby="saved-title">
+            <p class="saved__title" id="saved-title">One released cell</p>
+            <div class="saved__body" id="saved-body"><div class="skeleton" aria-hidden="true"></div></div>
+          </article>
+        </div>
+       </div>
+      </div>
+    </section>
+
+      <section class="section" id="paper" aria-labelledby="paper-h" style="--h: 1; --hm: 2">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="paper-h">The paper's count over 3,600 cells, rebuilt from released outputs</h2>
+            <p>The paper (Findings of ACL) asks what happens to requirements a prompt leaves unsaid. An LLM judge scores each output against 20 requirements per task, over three tasks: product descriptions, commit messages and trip plans.</p>
+            <p>One cell is a requirement, a prompt and a model update. A cell regresses when the pass rate over 100 judged examples falls by more than 20 points from the older model to the newer one, within the Llama or the gpt-4o family.</p>
+            <p>Our own code, run on the authors' figshare files without calling any model, gives 214 of 3,600 unspecified cells (5.94%) and 109 of 3,600 specified cells (3.03%), a ratio of 1.96, as in the paper's notebook to 6 decimals. With the requirements resampled, that ratio's 95% interval runs from 1.22 to 4.93.</p>
+            <p class="note">Two cells sit exactly on a drop of 1/5; float arithmetic counts them, as the paper's notebook does. An exact rational recount gives 213 against 108 (ratio 1.97), and no conclusion changes.</p>
+          </div>
+          <figure data-ui class="panel fields" aria-labelledby="fields-h">
+            <h3 class="fields__h" id="fields-h">Every cell, one square each</h3>
+            <div class="fields__pair" id="fields"><div class="skeleton skeleton--tall" aria-hidden="true"></div></div>
+            <p class="fields__key" id="fields-key"></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="reference" aria-labelledby="reference-h" style="--h: 1">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="reference-h">A label-exchange reference under the 20-point count</h2>
+            <p>For every cell we exchanged the two versions' saved verdicts example by example, 10,000 times, and kept the share of exchanges that dropped past 20 points. That share conditions on the sampled outputs, so it is a reference point, not what one model's rerun would give.</p>
+            <p>It is 0.49% for unspecified cells and 0.04% for specified cells. Their gap, 0.45 points (95% interval 0.01 to 1.14), straddles the 0.29-point margin fixed in the locally hash-sealed protocol, so H1 is not supported. The protocol's Primary endpoint text reads this as H0 standing; its Analysis plan text calls it inconclusive.</p>
+            <p>Above the reference, 5.45% of unspecified and 2.99% of specified cells regress, a difference of 2.46 points (0.34 to 4.84). An independent-Bernoulli reference, which ignores the pairing of outputs, gives a gap of 0.41 points (0.11 to 0.81).</p>
+            <p class="note">For unspecified cells the reference rate is about 8% of the observed rate of 20-point drops (0.49% against 5.94%) and about 65% of it at 5 points (9.22% against 14.11%).</p>
+          </div>
+          <div class="noise__evidence">
+          <figure data-ui class="panel chart-panel" aria-labelledby="reference-chart-h">
+            <h3 class="chart-panel__h" id="reference-chart-h">Reference gaps and the excess between types, in percentage points, with 95% intervals</h3>
+            <div id="reference-chart" class="chart"><div class="skeleton" aria-hidden="true"></div></div>
+          </figure>
+        <div class="sweep">
+          <h3 id="sweep-h">The same comparison at four drop thresholds, in points</h3>
+          <div class="sweep__controls">
+            <button class="btn btn--secondary" id="sweep-play" type="button">Step through thresholds</button>
+            <button class="btn btn--secondary" id="sweep-pause" type="button" hidden>Pause</button>
+          </div>
+          <p class="sweep__state" id="sweep-state" role="status" aria-live="polite">Showing all four thresholds</p>
+          <div class="scroll-region" data-ui role="region" aria-labelledby="sweep-h" tabindex="0">
+            <table class="sweep__table" id="sweep-table">
+              <thead><tr><th scope="col">Threshold</th><th scope="col">Reference gap</th><th scope="col">95% interval</th><th scope="col">Over raw gap</th><th scope="col">Excess, 95% interval</th></tr></thead>
+              <tbody>
+                <tr data-step="0"><th scope="row">-0.20</th><td>0.452</td><td>0.011 to 1.136</td><td>15.5%</td><td>2.46, 0.34 to 4.84</td></tr>
+                <tr data-step="1"><th scope="row">-0.15</th><td>0.585</td><td>0.072 to 1.265</td><td>15.8%</td><td>3.11, 0.57 to 5.88</td></tr>
+                <tr data-step="2"><th scope="row">-0.10</th><td>1.184</td><td>0.328 to 2.147</td><td>24.6%</td><td>3.62, 0.83 to 6.70</td></tr>
+                <tr data-step="3"><th scope="row">-0.05</th><td>3.135</td><td>0.905 to 5.494</td><td>52.5%</td><td>2.84, 0.92 to 4.99</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section statement" id="split" data-moment="word-highlight" aria-labelledby="split-h" style="--h: 1">
+        <div class="wrap">
+          <p class="t-label">Split by model family, at a 20-point drop</p>
+          <h2 class="mo-wh__text" id="split-h">Pooled over six updates, the paper's direction holds. Split by family, the excess gap on unsaid requirements is <strong>5.31 points</strong> larger in the three Llama updates than in the three gpt-4o updates (95% interval 0.85 to 10.87).</h2>
+        </div>
+      </section>
+
+      <section class="section" id="families" aria-labelledby="families-h" style="--h: 1; --hm: 2">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="families-h">Llama and gpt-4o updates, measured apart and compared</h2>
+            <p>Llama: 151 of 1,800 unspecified against 52 of 1,800 specified cells regress (8.39% against 2.89%); the excess difference is 5.12 points (95% interval 1.27 to 9.62).</p>
+            <p>gpt-4o: 63 of 1,800 against 57 of 1,800 (3.50% against 3.17%); the excess difference is -0.19 points (-2.57 to 1.96). At 60 requirements this block is indeterminate: its minimum detectable effect at 80% power is 3.23 points, more than the paper's pooled 2.92-point gap.</p>
+            <p>Resampling each requirement's Llama and gpt-4o cells together, the Llama excess difference is 5.31 points larger than the gpt-4o one (0.85 to 10.87; 0.81% of 10,000 draws at or below 0). We chose this contrast after seeing the family values and hash-sealed its readings before it ran.</p>
+            <p>The paper shows the effect for one gpt-4o update (05-13 to 08-06), and neither Sec. 3.3 nor Appendix C.2 prints a per-family share. The difference is one of setup: the paper pools six updates and subtracts no reference.</p>
+          </div>
+          <figure data-ui class="panel chart-panel" aria-labelledby="family-chart-h">
+            <h3 class="chart-panel__h" id="family-chart-h">Excess difference by family and between families, in percentage points, with 95% intervals</h3>
+            <div id="family-chart" class="chart"><div class="skeleton" aria-hidden="true"></div></div>
+            <div class="scroll-region panel__table" role="region" aria-label="Regressed cells by family" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Updates</th><th scope="col">Unspecified cells past the line</th><th scope="col">Specified cells past the line</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Llama (three)</th><td>151 of 1,800</td><td>52 of 1,800</td></tr>
+                  <tr><th scope="row">gpt-4o (three)</th><td>63 of 1,800</td><td>57 of 1,800</td></tr>
+                  <tr><th scope="row">All six, pooled</th><td>214 of 3,600</td><td>109 of 3,600</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="tasks" aria-labelledby="tasks-h" style="--h: 1">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="tasks-h">Tasks examined after the seal, beside the development task</h2>
+            <p>Product descriptions were inspected before the protocol was sealed; commit messages and trip plans, 40 requirements, were not. Every task block here has fewer than the protocol's 50 regressed cells in at least one type and family, so these numbers are descriptive.</p>
+            <p>Commit messages and trip plans: raw gap 1.54 points (95% interval -0.46 to 3.96), excess difference 0.88 points (-1.12 to 3.39), Llama minus gpt-4o 6.29 points (0.57 to 13.82).</p>
+            <p>Product descriptions supply 68 of the 105-cell difference in regressed counts: raw gap 5.67 points (1.08 to 10.92), Llama minus gpt-4o 3.35 points (-2.82 to 11.14), an interval that includes 0.</p>
+            <p>Within gpt-4o the excess difference is -2.26 points (-5.32 to -0.11) on commit messages and trip plans and 3.95 points (0.32 to 8.39) on product descriptions, so its pooled value near 0 combines blocks of opposite sign.</p>
+          </div>
+          <figure data-ui class="panel chart-panel" aria-labelledby="task-chart-h">
+            <h3 class="chart-panel__h" id="task-chart-h">Raw gap and Llama minus gpt-4o by task group, in percentage points, with 95% intervals</h3>
+            <div id="task-chart" class="chart"><div class="skeleton" aria-hidden="true"></div></div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--card" id="inspect" aria-labelledby="inspect-h" style="--h: 2">
+        <div class="wrap">
+          <h2 id="inspect-h">Inspect one requirement across 20 prompts</h2>
+          <p class="measure">Pick a task, a requirement and a model update. Each row is one prompt; the bar is the pass-rate change in percentage points (pp), and the rose line marks a drop of 20 points. Open a row to see its 100 verdicts, exchange them once as the reference does, and download the case sheet.</p>
+          <div class="controls" id="controls" role="group" aria-label="Choose a cell">
+            <div class="field"><label for="pick-task">Task</label><select id="pick-task"></select></div>
+            <div class="field field--wide"><label for="pick-req">Requirement</label><select id="pick-req"></select></div>
+            <div class="field"><label for="pick-update">Model update</label><select id="pick-update"></select></div>
+          </div>
+          <p class="status status--inline" id="inspect-status" role="status" aria-live="polite"></p>
+          <div class="inspector" id="inspector">
+            <div class="rows" data-ui id="rows"><div class="skeleton skeleton--tall" aria-hidden="true"></div></div>
+            <div class="inspector__side">
+            <div class="detail panel" data-ui id="detail" aria-live="polite"></div>
+            <div class="compare" id="compare"></div>
+            <div class="export">
+            <button class="btn btn--primary" id="export" type="button"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download the case sheet</button>
+            <p class="export__note" id="export-note" role="status" aria-live="polite">The file carries the data hash and claim ids; <code>python3 website/tools/check_export.py &lt;file&gt;</code> recomputes every value in it from the released verdicts.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+  </main>
+
+  <footer class="footer closing" id="checks" aria-labelledby="checks-h" style="--h: 1">
+    <div class="wrap">
+      <!-- Icons: Lucide (ISC), via the /ui icon tool. -->
+      <div class="closing__cta">
+        <h2 id="checks-h">Checks, limits and sources</h2>
+          <div class="disclosures">
+          <details>
+            <summary><span>What we reproduced</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>The paper's model-update statistic: the share of cells whose pass rate drops by more than 20 points over a model update, for unspecified against specified requirements. Released-output replay: 214 of 3,600 against 109 of 3,600, ratio 1.96, equal to the paper to 6 decimals. No model was called. With a requirement-cluster interval the raw gap is 2.92 points (0.83 to 5.25).</p>
+          </details>
+          <details>
+            <summary><span>What we extended and measured</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>A label-exchange reference for every cell from 10,000 exchanges (5 resampling streams of 2,000), the reference gap between types and the excess above it, each with a requirement-cluster bootstrap interval from 4,000 draws as sealed; reference gaps per stream range from 0.4487 to 0.4554 points, and 37 of 4,000 draws put the excess difference at or below 0. Then a post hoc amendment, its readings hash-sealed before it ran: the Llama-minus-gpt-4o contrast of the excess gap from 10,000 paired draws, 5.31 points (0.85 to 10.87), and against an independent-Bernoulli reference 5.31 points (0.83 to 10.87).</p>
+          </details>
+          <details>
+            <summary><span>What the inspector does</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>It reads the released verdicts for one task at a time, recomputes each cell's pass rates from them, and shows the label-exchange reference rate from our sealed run. The exchange button draws one random relabelling in your browser; it is a demonstration, not the 10,000-draw estimate. No model output or judge text is shown, only verdicts and the requirement wording.</p>
+          </details>
+          <details>
+            <summary><span>Methods</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Pass rate: the share of applicable examples that meet the requirement, or 1 when none applies, as in the paper's notebook. The exchange swaps each example's pair of verdicts between the two model versions, the same swap for every requirement of that example. The bootstrap resamples the 20 requirements within each task; the amendment resamples each requirement with its Llama and gpt-4o cells together. The protocol, with its margin of 0.29 points, was sealed before any commit-message or trip-plan number was computed.</p>
+          </details>
+          <details>
+            <summary><span>Limits</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <ul>
+              <li>The family contrast is post hoc: chosen after the family values were seen, with its readings fixed and sealed before it ran.</li>
+              <li>The label-exchange reference conditions on the sampled outputs, so it is not a fresh generation; the Bernoulli reference ignores per-example difficulty.</li>
+              <li>Intervals cover resampling of requirements given the released outputs, not output-sampling uncertainty or dependence through shared outputs.</li>
+              <li>The judge ran at temperature 0 on a hosted model from the same provider as gpt-4o; a bias that changes between gpt-4o snapshots would not cancel, and it is not measured here.</li>
+              <li>Product descriptions, inspected before the seal, carry most of the pooled gap.</li>
+              <li>Not run: the global and conditional requirement split (the released is_applicable field could approximate it), and repeated generations per example, because the Llama models are 70B, beyond this laptop's memory, and hosted access is paid.</li>
+            </ul>
+          </details>
+          <details>
+            <summary><span>Evidence</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>A second implementation that imports none of our analysis code passed 62 of 62 checks on the sealed run and rejected 10 of 10 planted corruptions; from the exact permutation distribution it gives a reference gap of 0.4514 points (95% interval 0.0139 to 1.1356; on the producer's arrays, 0.0112 to 1.1423). For the amendment, a second implementation passed 45 of 45 checks, rejected 15 of 15 planted corruptions and gives the family contrast as 5.31 points (0.86 to 10.60). Clean reruns from fresh environments matched 349 of 349 and 794 of 794 compared fields. Every number on this page is a claim in claims.json; the data file is checked field by field against the runs.</p>
+          </details>
+          <details>
+            <summary><span>Sources and licences</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Paper: Chenyang Yang (lead author), Yike Shi, Qianou Ma, Michael Xieyang Liu, Christian Kästner and Tongshuang Wu, "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts", Findings of ACL, <a href="https://arxiv.org/abs/2505.13360">arXiv</a>. Data: the authors' judged outputs on <a href="https://figshare.com/articles/dataset/29067656">figshare</a>, CC BY 4.0; this site repackages only the verdicts and requirement wording. Fonts: Big Shoulders Display and Public Sans, SIL Open Font License. Our code and this page are released with the study repository.</p>
+          </details>
+        </div>
+        <div class="footer__call">
+          <p>Every count above can be checked against the 100 verdicts behind it.</p>
+          <a class="btn btn--primary" href="#inspect">Inspect a requirement</a>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <p>Study and website by Harsh Kashyap.</p>
+        <p>An independent study of "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts"; not affiliated with or endorsed by its authors.</p>
+        <p class="footer__small">Data: Yang et al., CC BY 4.0.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

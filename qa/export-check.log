@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/case-sheet-trip-req8-llama-31-33.json"
+exit 0
+case sheet PASS (trip, requirement 7, llama-31-33)
+

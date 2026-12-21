@@ -1,0 +1,8 @@
+{"t": 1796784303.191243, "event": "start", "run": "run-1"}
+{"t": 1796784311.582324, "event": "reproduction", "share": {"unspecified": 0.059444444444444446, "specified": 0.03027777777777778}}
+{"t": 1796784334.4355562, "event": "null_done", "seed": 11}
+{"t": 1796784357.364108, "event": "null_done", "seed": 12}
+{"t": 1796784378.810047, "event": "null_done", "seed": 13}
+{"t": 1796784402.878154, "event": "null_done", "seed": 14}
+{"t": 1796784427.834719, "event": "null_done", "seed": 15}
+{"t": 1796784433.259017, "event": "done"}

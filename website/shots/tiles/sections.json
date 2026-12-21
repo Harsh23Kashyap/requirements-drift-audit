@@ -1,0 +1,338 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 73,
+   "scrollHeight": 8219,
+   "screens": 9.13,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "reference",
+     "cls": "section",
+     "top": 1800,
+     "h": 1019,
+     "hScreens": 1.13,
+     "offGrid": 119,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1800
+      },
+      {
+       "file": "desktop-sec-03-b.jpg",
+       "scrollY": 1919
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "split",
+     "cls": "section statement mo-wh",
+     "top": 2819,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2819
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "families",
+     "cls": "section",
+     "top": 3719,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 3719
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "tasks",
+     "cls": "section",
+     "top": 4619,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4619
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "inspect",
+     "cls": "section section--card",
+     "top": 5519,
+     "h": 1800,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 5519
+      },
+      {
+       "file": "desktop-sec-07-b.jpg",
+       "scrollY": 6419
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "footer",
+     "id": "checks",
+     "cls": "footer closing",
+     "top": 7319,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 7319
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 0,
+   "scrollHeight": 13731,
+   "screens": 16.27,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero",
+     "top": 73,
+     "h": 1419,
+     "hScreens": 1.68,
+     "offGrid": 575,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 73
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 648
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 1492,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 1492
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 2336
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "reference",
+     "cls": "section",
+     "top": 3180,
+     "h": 1715,
+     "hScreens": 2.03,
+     "offGrid": 27,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 3180
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 4024
+      },
+      {
+       "file": "mobile-sec-03-c.jpg",
+       "scrollY": 4051
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "split",
+     "cls": "section statement mo-wh",
+     "top": 4895,
+     "h": 844,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 4895
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "families",
+     "cls": "section",
+     "top": 5739,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 5739
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 6583
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "tasks",
+     "cls": "section",
+     "top": 7427,
+     "h": 1077,
+     "hScreens": 1.28,
+     "offGrid": 233,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 7427
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 7660
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "inspect",
+     "cls": "section section--card",
+     "top": 8504,
+     "h": 4296,
+     "hScreens": 5.09,
+     "offGrid": 76,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 8504
+      },
+      {
+       "file": "mobile-sec-07-b.jpg",
+       "scrollY": 9348
+      },
+      {
+       "file": "mobile-sec-07-c.jpg",
+       "scrollY": 10192
+      },
+      {
+       "file": "mobile-sec-07-d.jpg",
+       "scrollY": 11036
+      },
+      {
+       "file": "mobile-sec-07-e.jpg",
+       "scrollY": 11880
+      },
+      {
+       "file": "mobile-sec-07-f.jpg",
+       "scrollY": 11956
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "footer",
+     "id": "checks",
+     "cls": "footer closing",
+     "top": 12800,
+     "h": 931,
+     "hScreens": 1.1,
+     "offGrid": 87,
+     "tiles": [
+      {
+       "file": "mobile-sec-08-a.jpg",
+       "scrollY": 12800
+      },
+      {
+       "file": "mobile-sec-08-b.jpg",
+       "scrollY": 12887
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-14T21:34:12.113Z"
+}

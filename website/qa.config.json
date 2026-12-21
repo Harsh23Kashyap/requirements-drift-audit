@@ -1,0 +1,20 @@
+{
+  "base": "/",
+  "readySelector": "#main[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["what-prompts-dont-say:prefs"],
+  "steps": [
+    {"name": "choose the commit message task", "actions": [{"select": ["#pick-task", "commitpack"]}, {"wait": 600}], "expect": [{"text": ["#rows", "Prompts that leave it unsaid"]}, {"text": ["#pick-req", "1\\. "]}]},
+    {"name": "choose a requirement and an update", "actions": [{"select": ["#pick-req", "3"]}, {"select": ["#pick-update", "gpt4o-0513-0806"]}, {"wait": 300}], "expect": [{"visible": "#detail h3"}, {"count": ["#rows .row", 20]}]},
+    {"name": "open the first prompt row", "actions": [{"click": "#rows li:first-child .row"}], "expect": [{"text": ["#detail h3", "^Prompt "]}, {"count": ["#rows .row[aria-pressed=true]", 1]}]},
+    {"name": "exchange the verdicts once", "actions": [{"click": "#exchange"}], "expect": [{"text": ["#detail", "swapped in this draw"]}]},
+    {"name": "compare over all six updates", "actions": [], "expect": [{"count": ["#compare tbody tr", 6]}]},
+    {"name": "switch the theme", "actions": [{"click": "#theme"}], "expect": [{"count": ["#theme[aria-pressed=true]", 1]}]},
+    {"name": "open the sources disclosure", "actions": [{"click": "#checks details:last-child summary"}], "expect": [{"visible": "#checks details:last-child p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#sweep-play"}], "play": "#sweep-play", "pausedExpect": [{"text": ["#sweep-state", "Paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

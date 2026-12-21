@@ -1,0 +1,9 @@
+{
+ "slug": "unsaid-requirements",
+ "institution": "Carnegie Mellon University",
+ "area": "software engineering for AI: prompt underspecification and model-update regressions",
+ "accent": "#f2afc8",
+ "type_pairing": "Big Shoulders Display headings and figures / Public Sans text and controls",
+ "archetype": "saved-cell split: question and finding left, one released cell's verdict strips on an ink panel right; two 3,600-cell fields below",
+ "signature": "regression field: every requirement, prompt and update cell as one square in a 60 by 60 grid, drops past 20 points filled rose"
+}

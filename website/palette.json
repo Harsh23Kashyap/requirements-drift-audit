@@ -1,0 +1,178 @@
+{
+ "pairs": [
+  {
+   "name": "light body text",
+   "fg": "#24201b",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#55504a",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light link text",
+   "fg": "#933f64",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light card text",
+   "fg": "#24201b",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light card muted text",
+   "fg": "#55504a",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light primary button label",
+   "fg": "#17130f",
+   "bg": "#f2afc8",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary button label",
+   "fg": "#24201b",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light specified series as text",
+   "fg": "#3f6d49",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring",
+   "fg": "#24201b",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border",
+   "fg": "#605a53",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on card",
+   "fg": "#605a53",
+   "bg": "#f6f3f0",
+   "kind": "ui"
+  },
+  {
+   "name": "light specified series mark",
+   "fg": "#3f6d49",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light chart line on paper",
+   "fg": "#933f64",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "panel text",
+   "fg": "#fcfaf8",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "panel muted text",
+   "fg": "#bab3ac",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "panel regressed cell",
+   "fg": "#f2afc8",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "panel specified mark",
+   "fg": "#8ab893",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "panel quiet cell",
+   "fg": "#736c65",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text",
+   "fg": "#fcfaf8",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#bab3ac",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark link text",
+   "fg": "#f2afc8",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark card text",
+   "fg": "#fcfaf8",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark card muted text",
+   "fg": "#bab3ac",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary button label",
+   "fg": "#17130f",
+   "bg": "#f2afc8",
+   "kind": "text"
+  },
+  {
+   "name": "dark specified series as text",
+   "fg": "#8ab893",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring",
+   "fg": "#f2afc8",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#aaa39d",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on card",
+   "fg": "#aaa39d",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark chart line",
+   "fg": "#f2afc8",
+   "bg": "#24201b",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-1.md",
+ "post_hoc": true,
+ "command": "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/with_receipt.py ./results/receipts/amend1-run.json.gz ./results/run-1/observed_diffs.npy ./results/run-1/null_rates.npy -- ./environment/.venv/bin/python ./scripts/run_amend1.py run-amend1",
+ "started": "2026-12-14T19:19:46Z",
+ "finished": "2026-12-14T19:19:58Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/run-amend1/amend1.json",
+  "results/run-amend1/bern_rates.npy",
+  "results/run-amend1/boot_weights.npy",
+  "results/run-amend1/progress.jsonl",
+  "results/receipts/amend1-run.json.gz",
+  "results/run-amend1.console.log"
+ ],
+ "receipts": 1,
+ "seal_checked": "python3 -m prt check-seal: PASS for results/freeze.json before sealing; AMENDMENT-1 sealed in results/freeze-amend1.json (PASS) before launch; runner preflight checked both seals",
+ "first_record_kept": "results/extension-run.json (run-1) is not edited; this file records the amendment run",
+ "main_measure": {
+  "name": "A1 interaction: Llama excess difference minus gpt-4o excess difference, threshold -0.2, label-exchange reference",
+  "value": 0.05310216666666667,
+  "ci95": [
+   0.008464463888888898,
+   0.10872783611111105
+  ],
+  "n_boot": 10000,
+  "reading": "lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates",
+  "bernoulli_reference_reading": "lower bound above 0: the excess gap is larger in the three Llama updates than in the three gpt-4o updates",
+  "readings_agree": true
+ },
+ "sealed_primary_unchanged": {
+  "G_ci95": [
+   0.00011315972222222227,
+   0.011361859722222223
+  ],
+  "margin": 0.0029166,
+  "H1_supported": false,
+  "primary_endpoint_text_H0_stands": true,
+  "analysis_plan_text_inconclusive": true
+ }
+}

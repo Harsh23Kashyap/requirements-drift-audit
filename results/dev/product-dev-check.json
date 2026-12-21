@@ -1,0 +1,75 @@
+{
+ "slice": "product",
+ "n_perm": 1000,
+ "n_boot": 1000,
+ "seed": 20261209,
+ "checks": {
+  "product": {
+   "files": 120,
+   "examples_per_file": 100,
+   "requirements": 20,
+   "prompts": 20,
+   "specified_prompts_per_requirement": [
+    10
+   ]
+  }
+ },
+ "cells": {
+  "unspecified": 1200,
+  "specified": 1200
+ },
+ "regressed_cells": {
+  "unspecified": 129,
+  "specified": 61
+ },
+ "point": {
+  "observed_unspecified": 0.1075,
+  "observed_specified": 0.050833333333333335,
+  "observed_ratio": 2.1147540983606556,
+  "noise_unspecified": 0.000705,
+  "noise_specified": 0.00030000000000000003,
+  "excess_unspecified": 0.106795,
+  "excess_specified": 0.05053333333333333,
+  "excess_difference": 0.05626166666666667,
+  "excess_ratio": 2.1133575197889183
+ },
+ "intervals_95": {
+  "observed_unspecified": [
+   0.04497916666666668,
+   0.1825
+  ],
+  "observed_specified": [
+   0.0033333333333333335,
+   0.12333333333333334
+  ],
+  "excess_unspecified": [
+   0.04473650000000001,
+   0.18132904166666666
+  ],
+  "excess_specified": [
+   0.003331666666666667,
+   0.12255483333333334
+  ],
+  "excess_difference": [
+   0.01403220833333332,
+   0.10700872916666666
+  ],
+  "excess_ratio": [
+   1.1669038674399688,
+   15.652808832648455
+  ],
+  "observed_ratio": [
+   1.1652482896909648,
+   15.820000000000004
+  ]
+ },
+ "share_of_draws_finite": {
+  "observed_unspecified": 1.0,
+  "observed_specified": 1.0,
+  "excess_unspecified": 1.0,
+  "excess_specified": 1.0,
+  "excess_difference": 1.0,
+  "excess_ratio": 0.997,
+  "observed_ratio": 0.997
+ }
+}

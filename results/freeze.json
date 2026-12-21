@@ -1,0 +1,15 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T02:36:21+0530",
+ "files": {
+  "PROTOCOL.md": "b4bb37a941f72762597d7e4a3df09a51961bf484e6a2cc7db62d24acc89605f9",
+  "environment/inputs.sha256": "a8909ff1c8e978d65b0226dcbb8e553b940cadf2a59e335c5d18c2e9c730c46c",
+  "environment/pyproject.toml": "6c5a28d251d3ab4b168c68c4add882e5b25aa123ff5faee39c4779d43c0e5b81",
+  "environment/uv.lock": "a39f6e013eb8bfd911639a327887af0cf19bf8749ecc567898dbaa0ada7768d4",
+  "scripts/common.py": "77bf90205028afd41e078413db8bb6a6f46bda6c8fee51aea614ec2e77d1194c",
+  "scripts/run_sealed.py": "5d6187ded734253a78f4104c28347f6b6055bf864381294bf92a594e68ca74ac",
+  "scripts/with_receipt.py": "d1b794663732af2b82905c0e89d78eeb15c2eaa77b964b53ee2d575b6761f2f3",
+  "src/underspec_noise.py": "61ea3c9024f6206650cb9ae5d15a429854d5d6d6154e196499ca95353874b6e3",
+  "tests/test_underspec_noise.py": "34a1f18a8ddfe5e284c47368ea90b383a7fd7afc213663a925714b2ac1f84fc6"
+ }
+}

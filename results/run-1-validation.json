@@ -1,0 +1,626 @@
+{
+ "validator": "validate/validate_noise_floor.py",
+ "label": "separately implemented local validation",
+ "run": "run-1",
+ "inputs": {
+  "results/run-1/reproduction.json": "e586e403cb64dfeac2d8e0e3da2f569aa81840f0806ad33c21ce6cfe931ce63b",
+  "results/run-1/extension.json": "d21badf8a3d09f37d677ef47510121d21d6fde3d1f32b1560f18e5413a89229f",
+  "results/run-1/null_rates.npy": "fb09d6f6480559dfa6fa0c12340f350d06748b4d35ff4b3fd4c43e14b8975f35",
+  "results/run-1/observed_diffs.npy": "3cd9ddcd438b9f5d5b469529c09878d5062a27b7c9156954b46ce4b0f3932739",
+  "data/requirements/product.json": "e9671ae743f2316f2823b5b3d293655760c7d27adf55edbd90235a8391ab66fb",
+  "data/requirements/commitpack.json": "2a91c0660d6a2e28ca27c700894bcf2a48c25a53a5533e5b3c0081804ee5e364",
+  "data/requirements/trip.json": "fbff1dbae104572346430aae88cc0f4097e1d69a0532a2be804cadc8d0ec9a2a",
+  "data/prompts/product_n10.json": "56c2ed75d37a1cf49d70deda2532f6bd3662a9d924a677f7f51a35df708bdb37",
+  "data/prompts/commitpack_n10.json": "6e2ed380a94c61d0b42ad5a14372d5259d9b8d46eff02734c24e75d549e05aac",
+  "data/prompts/trip_n10.json": "aa4932a94b6b0439ce9f8c80b696b40ad3fe85cf5a29e70e90d614eab1e2ef50",
+  "cache/datasets/figshare-29067656/commitpack-results.zip": "2c23efffb474407af394e468dcdea8ccfece7b9fe7bc086d6b1e335998134aeb",
+  "cache/datasets/figshare-29067656/product-results.zip": "9039803e7a32fca6bd3cd239109cffdce6cf9c506649475702aa1d4e25035906",
+  "cache/datasets/figshare-29067656/trip-results.zip": "6ed60e367222619314f11f18073e7f54e062215d02c4ecc19ba5b7d417fe18fd"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash: data/requirements/product.json",
+   "ok": true,
+   "detail": "e9671ae743f2316f"
+  },
+  {
+   "name": "hash: data/requirements/commitpack.json",
+   "ok": true,
+   "detail": "2a91c0660d6a2e28"
+  },
+  {
+   "name": "hash: data/requirements/trip.json",
+   "ok": true,
+   "detail": "fbff1dbae1045723"
+  },
+  {
+   "name": "hash: data/prompts/product_n10.json",
+   "ok": true,
+   "detail": "56c2ed75d37a1cf4"
+  },
+  {
+   "name": "hash: data/prompts/commitpack_n10.json",
+   "ok": true,
+   "detail": "6e2ed380a94c61d0"
+  },
+  {
+   "name": "hash: data/prompts/trip_n10.json",
+   "ok": true,
+   "detail": "aa4932a94b6b0439"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/commitpack-results.zip",
+   "ok": true,
+   "detail": "2c23efffb474407a"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/product-results.zip",
+   "ok": true,
+   "detail": "9039803e7a32fca6"
+  },
+  {
+   "name": "hash: cache/datasets/figshare-29067656/trip-results.zip",
+   "ok": true,
+   "detail": "6ed60e3672226193"
+  },
+  {
+   "name": "cohort/product: 6 models x 20 prompts present",
+   "ok": true,
+   "detail": "120 files"
+  },
+  {
+   "name": "cohort/product: 100 examples x 20 requirements per file",
+   "ok": true,
+   "detail": "[(100, 20)]"
+  },
+  {
+   "name": "cohort/product: matches reproduction.json checks",
+   "ok": true,
+   "detail": "{\"files\": 120, \"examples_per_file\": 100, \"requirements\": 20, \"prompts\": 20, \"specified_prompts_per_requirement\": [10]}"
+  },
+  {
+   "name": "split/product: each requirement specified in 10 of 20 prompts, cyclic N=10",
+   "ok": true,
+   "detail": "specified prompts per requirement [10]"
+  },
+  {
+   "name": "split/product: the 100 inputs are identical and in the same order across 6 models",
+   "ok": true,
+   "detail": "same 100 inputs across all 20 prompts too: True"
+  },
+  {
+   "name": "cohort/commitpack: 6 models x 20 prompts present",
+   "ok": true,
+   "detail": "120 files"
+  },
+  {
+   "name": "cohort/commitpack: 100 examples x 20 requirements per file",
+   "ok": true,
+   "detail": "[(100, 20)]"
+  },
+  {
+   "name": "cohort/commitpack: matches reproduction.json checks",
+   "ok": true,
+   "detail": "{\"files\": 120, \"examples_per_file\": 100, \"requirements\": 20, \"prompts\": 20, \"specified_prompts_per_requirement\": [10]}"
+  },
+  {
+   "name": "split/commitpack: each requirement specified in 10 of 20 prompts, cyclic N=10",
+   "ok": true,
+   "detail": "specified prompts per requirement [10]"
+  },
+  {
+   "name": "split/commitpack: the 100 inputs are identical and in the same order across 6 models",
+   "ok": true,
+   "detail": "same 100 inputs across all 20 prompts too: True"
+  },
+  {
+   "name": "cohort/trip: 6 models x 20 prompts present",
+   "ok": true,
+   "detail": "120 files"
+  },
+  {
+   "name": "cohort/trip: 100 examples x 20 requirements per file",
+   "ok": true,
+   "detail": "[(100, 20)]"
+  },
+  {
+   "name": "cohort/trip: matches reproduction.json checks",
+   "ok": true,
+   "detail": "{\"files\": 120, \"examples_per_file\": 100, \"requirements\": 20, \"prompts\": 20, \"specified_prompts_per_requirement\": [10]}"
+  },
+  {
+   "name": "split/trip: each requirement specified in 10 of 20 prompts, cyclic N=10",
+   "ok": true,
+   "detail": "specified prompts per requirement [10]"
+  },
+  {
+   "name": "split/trip: the 100 inputs are identical and in the same order across 6 models",
+   "ok": true,
+   "detail": "same 100 inputs across all 20 prompts too: True"
+  },
+  {
+   "name": "counts: 3,600 cells per type",
+   "ok": true,
+   "detail": "3600 / 3600"
+  },
+  {
+   "name": "counts: regressed cells equal reproduction.json",
+   "ok": true,
+   "detail": "recomputed 214 / 109, producer {'unspecified': 214, 'specified': 109}"
+  },
+  {
+   "name": "counts: shares match the paper to 6 decimals",
+   "ok": true,
+   "detail": "0.059444 / 0.030278, ratio 1.963303"
+  },
+  {
+   "name": "identity: reproduction.json shares and ratio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "counts: float count = strict rational count + float-rounded ties at exactly -0.2",
+   "ok": true,
+   "detail": "strict rational {'unspecified': 213, 'specified': 108}, ties counted by float rounding {'unspecified': 1, 'specified': 1}"
+  },
+  {
+   "name": "cells: observed_diffs.npy equals the independent recomputation in every cell",
+   "ok": true,
+   "detail": "max abs deviation 0"
+  },
+  {
+   "name": "cells: Monte Carlo null rates are counts out of 10,000 permutations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cells: every Monte Carlo null rate agrees with the exact permutation rate (binomial, two-sided 1e-7)",
+   "ok": true,
+   "detail": "0 of 28800 cell-threshold rates outside"
+  },
+  {
+   "name": "identity: primary point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 5.42e-20"
+  },
+  {
+   "name": "exact: primary noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.004520, exact 0.004514"
+  },
+  {
+   "name": "exact: primary excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer 0.024647, exact 0.024653"
+  },
+  {
+   "name": "identity: threshold -0.15 point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 0"
+  },
+  {
+   "name": "exact: threshold -0.15 noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.005851, exact 0.005863"
+  },
+  {
+   "name": "exact: threshold -0.15 excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer 0.031093, exact 0.031081"
+  },
+  {
+   "name": "identity: threshold -0.1 point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 1.73e-18"
+  },
+  {
+   "name": "exact: threshold -0.1 noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.011838, exact 0.011863"
+  },
+  {
+   "name": "exact: threshold -0.1 excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer 0.036218, exact 0.036192"
+  },
+  {
+   "name": "identity: threshold -0.05 point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 0"
+  },
+  {
+   "name": "exact: threshold -0.05 noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.031355, exact 0.031385"
+  },
+  {
+   "name": "exact: threshold -0.05 excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer 0.028368, exact 0.028337"
+  },
+  {
+   "name": "identity: family llama point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 0"
+  },
+  {
+   "name": "exact: family llama noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.003802, exact 0.003795"
+  },
+  {
+   "name": "exact: family llama excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer 0.051198, exact 0.051205"
+  },
+  {
+   "name": "identity: family gpt-4o point estimates equal the means of the saved arrays",
+   "ok": true,
+   "detail": "max dev 0"
+  },
+  {
+   "name": "exact: family gpt-4o noise gap G within 0.0002 of the exact-permutation G",
+   "ok": true,
+   "detail": "producer 0.005238, exact 0.005233"
+  },
+  {
+   "name": "exact: family gpt-4o excess difference within 0.0002 of exact",
+   "ok": true,
+   "detail": "producer -0.001904, exact -0.001900"
+  },
+  {
+   "name": "identity: mean of per-seed G equals the reported G",
+   "ok": true,
+   "detail": "0.004519917"
+  },
+  {
+   "name": "bootstrap: observed_unspecified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.031667, 0.092507], validator [0.031111, 0.091389], SD of bounds at 4,000 draws [0.00053, 0.0006]"
+  },
+  {
+   "name": "bootstrap: observed_specified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.008889, 0.057785], validator [0.008611, 0.056944], SD of bounds at 4,000 draws [0.00042, 0.0005]"
+  },
+  {
+   "name": "bootstrap: observed_ratio 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [1.209047, 4.806826], validator [1.210526, 4.880024], SD of bounds at 4,000 draws [0.0097, 0.16]"
+  },
+  {
+   "name": "bootstrap: noise_unspecified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.000528, 0.011780], validator [0.000513, 0.011809], SD of bounds at 4,000 draws [1.2e-05, 9.1e-05]"
+  },
+  {
+   "name": "bootstrap: noise_specified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.000203, 0.000623], validator [0.000206, 0.000616], SD of bounds at 4,000 draws [3.3e-06, 4.8e-06]"
+  },
+  {
+   "name": "bootstrap: noise_gap 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.000113, 0.011362], validator [0.000112, 0.011423], SD of bounds at 4,000 draws [1.4e-05, 9.1e-05]"
+  },
+  {
+   "name": "bootstrap: excess_difference 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [0.003375, 0.048434], validator [0.003329, 0.048623], SD of bounds at 4,000 draws [0.00035, 0.00053]"
+  },
+  {
+   "name": "bootstrap: excess_ratio 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+   "ok": true,
+   "detail": "producer [1.098244, 4.496105], validator [1.095181, 4.528126], SD of bounds at 4,000 draws [0.01, 0.14]"
+  },
+  {
+   "name": "bootstrap: share of draws with excess difference <= 0 agrees (within 0.005)",
+   "ok": true,
+   "detail": "producer 0.00925, validator 0.01030"
+  },
+  {
+   "name": "decision: H1 (upper bound of G below M) gives the same verdict",
+   "ok": true,
+   "detail": "producer upper below M: False; validator upper 0.011423 vs M 0.0029166"
+  },
+  {
+   "name": "secondary: share of cells with permutation p < 0.05 and a negative diff (exact, p = P(D <= d))",
+   "ok": true,
+   "detail": "producer {'unspecified': 0.11055555555555556, 'specified': 0.06694444444444445}, exact {'unspecified': 0.11055555555555556, 'specified': 0.06722222222222222}; with strict P(D < d): {'unspecified': 0.1613888888888889, 'specified': 0.12555555555555556}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap requirements 0 and 1 of product in observed_diffs.npy",
+   "rejected": true,
+   "failed_checks": [
+    "cells: observed_diffs.npy equals the independent recomputation in every cell",
+    "identity: primary point estimates equal the means of the saved arrays",
+    "identity: threshold -0.15 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.1 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.05 point estimates equal the means of the saved arrays",
+    "identity: family llama point estimates equal the means of the saved arrays",
+    "identity: family gpt-4o point estimates equal the means of the saved arrays",
+    "bootstrap: observed_ratio 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: excess_difference 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: excess_ratio 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: share of draws with excess difference <= 0 agrees (within 0.005)"
+   ]
+  },
+  {
+   "name": "reorder: swap two cells of null_rates.npy",
+   "rejected": true,
+   "failed_checks": [
+    "cells: every Monte Carlo null rate agrees with the exact permutation rate (binomial, two-sided 1e-7)",
+    "identity: primary point estimates equal the means of the saved arrays",
+    "identity: threshold -0.15 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.1 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.05 point estimates equal the means of the saved arrays",
+    "identity: family llama point estimates equal the means of the saved arrays",
+    "bootstrap: noise_specified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: noise_gap 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap"
+   ]
+  },
+  {
+   "name": "score change: primary G in extension.json +0.0005",
+   "rejected": true,
+   "failed_checks": [
+    "identity: primary point estimates equal the means of the saved arrays",
+    "exact: primary noise gap G within 0.0002 of the exact-permutation G",
+    "identity: mean of per-seed G equals the reported G"
+   ]
+  },
+  {
+   "name": "score change: one cell's null rate +0.003 where the exact rate is 0",
+   "rejected": true,
+   "failed_checks": [
+    "cells: every Monte Carlo null rate agrees with the exact permutation rate (binomial, two-sided 1e-7)",
+    "identity: primary point estimates equal the means of the saved arrays",
+    "identity: family llama point estimates equal the means of the saved arrays"
+   ]
+  },
+  {
+   "name": "score change: upper 95% bound of G set to 0.0025 (below M)",
+   "rejected": true,
+   "failed_checks": [
+    "bootstrap: noise_gap 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap"
+   ]
+  },
+  {
+   "name": "membership change: one trip file (gpt-4o, prompt 4) removed from the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "loader: missing (model, prompt) file raises KeyError"
+   ]
+  },
+  {
+   "name": "membership change: trip requirement 8 duplicated over requirement 7 in both arrays",
+   "rejected": true,
+   "failed_checks": [
+    "cells: observed_diffs.npy equals the independent recomputation in every cell",
+    "cells: every Monte Carlo null rate agrees with the exact permutation rate (binomial, two-sided 1e-7)",
+    "identity: primary point estimates equal the means of the saved arrays",
+    "identity: threshold -0.15 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.1 point estimates equal the means of the saved arrays",
+    "identity: threshold -0.05 point estimates equal the means of the saved arrays",
+    "identity: family llama point estimates equal the means of the saved arrays",
+    "identity: family gpt-4o point estimates equal the means of the saved arrays",
+    "bootstrap: noise_unspecified 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: noise_gap 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: excess_difference 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap",
+    "bootstrap: excess_ratio 95% interval within 4 Monte Carlo SD of an independent 10,000-draw bootstrap"
+   ]
+  },
+  {
+   "name": "membership change: one unspecified cell dropped from the regressed count",
+   "rejected": true,
+   "failed_checks": [
+    "counts: regressed cells equal reproduction.json"
+   ]
+  },
+  {
+   "name": "label flip: one meets_requirement verdict flipped in the raw product data",
+   "rejected": true,
+   "failed_checks": [
+    "cells: observed_diffs.npy equals the independent recomputation in every cell"
+   ]
+  },
+  {
+   "name": "label flip: one regressed unspecified cell relabelled specified",
+   "rejected": true,
+   "failed_checks": [
+    "split/product: each requirement specified in 10 of 20 prompts, cyclic N=10",
+    "counts: 3,600 cells per type",
+    "counts: regressed cells equal reproduction.json",
+    "counts: shares match the paper to 6 decimals",
+    "identity: reproduction.json shares and ratio",
+    "identity: primary point estimates equal the means of the saved arrays",
+    "exact: primary excess difference within 0.0002 of exact",
+    "identity: threshold -0.15 point estimates equal the means of the saved arrays",
+    "exact: threshold -0.15 excess difference within 0.0002 of exact",
+    "identity: threshold -0.1 point estimates equal the means of the saved arrays",
+    "exact: threshold -0.1 excess difference within 0.0002 of exact",
+    "identity: threshold -0.05 point estimates equal the means of the saved arrays",
+    "exact: threshold -0.05 noise gap G within 0.0002 of the exact-permutation G",
+    "exact: threshold -0.05 excess difference within 0.0002 of exact",
+    "identity: family llama point estimates equal the means of the saved arrays",
+    "exact: family llama excess difference within 0.0002 of exact",
+    "identity: family gpt-4o point estimates equal the means of the saved arrays",
+    "exact: family gpt-4o excess difference within 0.0002 of exact"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.004514046642637126,
+  "primary_endpoint_name": "noise-floor gap G at -0.2 (exact permutation distribution)",
+  "primary_ci95_from_exact_nulls": [
+   0.00013921926887490845,
+   0.011355604227052275
+  ],
+  "primary_ci95_from_producer_arrays_10000_draws": [
+   0.0001124361111111111,
+   0.011423143749999998
+  ],
+  "regressed": {
+   "unspecified": 214,
+   "specified": 109
+  },
+  "share": {
+   "unspecified": 0.059444444444444446,
+   "specified": 0.03027777777777778,
+   "ratio": 1.963302752293578
+  },
+  "regressed_strict_rational": {
+   "unspecified": 213,
+   "specified": 108
+  },
+  "share_strict_rational": {
+   "unspecified": 0.059166666666666666,
+   "specified": 0.03,
+   "ratio": 1.9722222222222223
+  },
+  "float_ties_counted": [
+   {
+    "task": "product",
+    "pair": "llama3.1-70b -> llama3.3-70b",
+    "prompt": "fixed_6+7+8+9+10+11+12+13+14+15",
+    "requirement_index": 15,
+    "type": "specified",
+    "exact_diff": "-1/5"
+   },
+   {
+    "task": "product",
+    "pair": "llama3.1-70b -> llama3.3-70b",
+    "prompt": "fixed_8+9+10+11+12+13+14+15+16+17",
+    "requirement_index": 19,
+    "type": "unspecified",
+    "exact_diff": "-1/5"
+   }
+  ],
+  "blocks_exact": {
+   "primary": {
+    "observed_unspecified": 0.059444444444444446,
+    "observed_specified": 0.03027777777777778,
+    "observed_ratio": 1.963302752293578,
+    "noise_unspecified": 0.00490424573441723,
+    "noise_specified": 0.00039019909178010433,
+    "noise_gap": 0.004514046642637126,
+    "excess_unspecified": 0.054540198710027216,
+    "excess_specified": 0.029887578685997673,
+    "excess_difference": 0.024652620024029542,
+    "excess_ratio": 1.8248450061155101
+   },
+   "threshold -0.15": {
+    "observed_unspecified": 0.07527777777777778,
+    "observed_specified": 0.03833333333333333,
+    "observed_ratio": 1.963768115942029,
+    "noise_unspecified": 0.008628064520869292,
+    "noise_specified": 0.0027650758845181463,
+    "noise_gap": 0.005862988636351145,
+    "excess_unspecified": 0.06664971325690848,
+    "excess_specified": 0.035568257448815185,
+    "excess_difference": 0.031081455808093295,
+    "excess_ratio": 1.8738537684288115
+   },
+   "threshold -0.1": {
+    "observed_unspecified": 0.09972222222222223,
+    "observed_specified": 0.051666666666666666,
+    "observed_ratio": 1.9301075268817205,
+    "noise_unspecified": 0.025275159274383018,
+    "noise_specified": 0.01341177696039647,
+    "noise_gap": 0.011863382313986549,
+    "excess_unspecified": 0.0744470629478392,
+    "excess_specified": 0.038254889706270195,
+    "excess_difference": 0.03619217324156901,
+    "excess_ratio": 1.9460796650953853
+   },
+   "threshold -0.05": {
+    "observed_unspecified": 0.1411111111111111,
+    "observed_specified": 0.08138888888888889,
+    "observed_ratio": 1.733788395904437,
+    "noise_unspecified": 0.09219007459183773,
+    "noise_specified": 0.060804932300087974,
+    "noise_gap": 0.031385142291749754,
+    "excess_unspecified": 0.048921036519273375,
+    "excess_specified": 0.02058395658880091,
+    "excess_difference": 0.028337079930472464,
+    "excess_ratio": 2.376658554842162
+   },
+   "family llama": {
+    "observed_unspecified": 0.08388888888888889,
+    "observed_specified": 0.028888888888888888,
+    "observed_ratio": 2.9038461538461537,
+    "noise_unspecified": 0.004307615244537562,
+    "noise_specified": 0.000512728025150299,
+    "noise_gap": 0.003794887219387263,
+    "excess_unspecified": 0.07958127364435133,
+    "excess_specified": 0.02837616086373859,
+    "excess_difference": 0.05120511278061274,
+    "excess_ratio": 2.804511647170949
+   },
+   "family gpt-4o": {
+    "observed_unspecified": 0.035,
+    "observed_specified": 0.03166666666666667,
+    "observed_ratio": 1.105263157894737,
+    "noise_unspecified": 0.005500876224296898,
+    "noise_specified": 0.0002676701584099097,
+    "noise_gap": 0.005233206065886988,
+    "excess_unspecified": 0.029499123775703105,
+    "excess_specified": 0.03139899650825676,
+    "excess_difference": -0.001899872732553657,
+    "excess_ratio": 0.9394925652463427
+   }
+  },
+  "bootstrap_ci95_10000_draws": {
+   "observed_unspecified": [
+    0.03111111111111111,
+    0.0913888888888889
+   ],
+   "observed_specified": [
+    0.008611111111111113,
+    0.05694444444444445
+   ],
+   "observed_ratio": [
+    1.210526315789474,
+    4.880023809523808
+   ],
+   "noise_unspecified": [
+    0.0005134805555555555,
+    0.011808806944444443
+   ],
+   "noise_specified": [
+    0.00020613888888888892,
+    0.0006155034722222223
+   ],
+   "noise_gap": [
+    0.0001124361111111111,
+    0.011423143749999998
+   ],
+   "excess_difference": [
+    0.003329424305555557,
+    0.04862300625
+   ],
+   "excess_ratio": [
+    1.0951813618519424,
+    4.528126416341289
+   ]
+  },
+  "permutation_p_below_0.05": {
+   "le": {
+    "unspecified": 0.11055555555555556,
+    "specified": 0.06722222222222222
+   },
+   "lt": {
+    "unspecified": 0.1613888888888889,
+    "specified": 0.12555555555555556
+   }
+  }
+ },
+ "notes": [
+  "Noise-only rates are computed from the exact permutation distribution (2D convolution over examples), not by sampling.",
+  "Bootstrap seed 7700001 and 10,000 draws, independent of the producer's seed and draw count; tolerance is 4 Monte Carlo SD of each bound, estimated from 40 replicate 4,000-draw bootstraps.",
+  "Regression uses float comparison (diff < -0.2) as PROTOCOL.md and the paper's notebook do; an exact rational recount is recorded beside it, and the float-rounded ties at exactly -1/5 are listed in recomputed.float_ties_counted.",
+  "Pair order and the gpt-4o = 2024-08-06 alias follow PROTOCOL.md; the producer's array layout ([task, pair, prompt, requirement]) was read from its runner docstring comment, and the observed-diff check confirms it cell by cell."
+ ]
+}
