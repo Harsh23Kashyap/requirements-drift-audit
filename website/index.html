@@ -56,7 +56,7 @@
         <div class="hero__evidence">
           <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading the released verdicts</p>
           <div id="error" class="error" hidden>
-            <p>The saved results could not be loaded. Check the connection and press Retry; nothing on this page needs an account.</p>
+            <p>The saved results could not load. Check your connection and try again.</p>
             <button id="retry" class="btn btn--secondary" type="button"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Retry</button>
           </div>
           <article class="panel saved" data-ui id="saved" aria-labelledby="saved-title">
@@ -88,7 +88,7 @@
       <section class="section" id="reference" aria-labelledby="reference-h" style="--h: 1">
         <div class="wrap split">
           <div class="split__text">
-            <h2 id="reference-h">A label-exchange reference under the 20-point count</h2>
+            <h2 id="reference-h">A label-exchange reference for 20-point drops</h2>
             <p>For every cell we exchanged the two versions' saved verdicts example by example, 10,000 times, and kept the share of exchanges that dropped past 20 points. That share conditions on the sampled outputs, so it is a reference point, not what one model's rerun would give.</p>
             <p>It is 0.49% for unspecified cells and 0.04% for specified cells. Their gap, 0.45 points (95% interval 0.01 to 1.14), straddles the 0.29-point margin fixed in the locally hash-sealed protocol, so H1 is not supported. The protocol's Primary endpoint text reads this as H0 standing; its Analysis plan text calls it inconclusive.</p>
             <p>Above the reference, 5.45% of unspecified and 2.99% of specified cells regress, a difference of 2.46 points (0.34 to 4.84). An independent-Bernoulli reference, which ignores the pairing of outputs, gives a gap of 0.41 points (0.11 to 0.81).</p>
@@ -158,7 +158,7 @@
       <section class="section" id="tasks" aria-labelledby="tasks-h" style="--h: 1">
         <div class="wrap split">
           <div class="split__text">
-            <h2 id="tasks-h">Tasks examined after the seal, beside the development task</h2>
+            <h2 id="tasks-h">Tasks first examined after the protocol was sealed</h2>
             <p>Product descriptions were inspected before the protocol was sealed; commit messages and trip plans, 40 requirements, were not. Every task block here has fewer than the protocol's 50 regressed cells in at least one type and family, so these numbers are descriptive.</p>
             <p>Commit messages and trip plans: raw gap 1.54 points (95% interval -0.46 to 3.96), excess difference 0.88 points (-1.12 to 3.39), Llama minus gpt-4o 6.29 points (0.57 to 13.82).</p>
             <p>Product descriptions supply 68 of the 105-cell difference in regressed counts: raw gap 5.67 points (1.08 to 10.92), Llama minus gpt-4o 3.35 points (-2.82 to 11.14), an interval that includes 0.</p>
@@ -174,7 +174,7 @@
       <section class="section section--card" id="inspect" aria-labelledby="inspect-h" style="--h: 2">
         <div class="wrap">
           <h2 id="inspect-h">Inspect one requirement across 20 prompts</h2>
-          <p class="measure">Pick a task, a requirement and a model update. Each row is one prompt; the bar is the pass-rate change in percentage points (pp), and the rose line marks a drop of 20 points. Open a row to see its 100 verdicts, exchange them once as the reference does, and download the case sheet.</p>
+          <p class="measure">Choose a task, requirement and model update. Each row shows one prompt’s pass-rate change in percentage points (pp); the rose line marks a 20-point drop. Open a row to inspect its 100 verdicts or try one label exchange. Download the case sheet to check the numbers.</p>
           <div class="controls" id="controls" role="group" aria-label="Choose a cell">
             <div class="field"><label for="pick-task">Task</label><select id="pick-task"></select></div>
             <div class="field field--wide"><label for="pick-req">Requirement</label><select id="pick-req"></select></div>
@@ -208,7 +208,7 @@
             <p>The paper's model-update statistic: the share of cells whose pass rate drops by more than 20 points over a model update, for unspecified against specified requirements. Released-output replay: 214 of 3,600 against 109 of 3,600, ratio 1.96, equal to the paper to 6 decimals. No model was called. With a requirement-cluster interval the raw gap is 2.92 points (0.83 to 5.25).</p>
           </details>
           <details>
-            <summary><span>What we extended and measured</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <summary><span>Additional analyses</span><svg class="icon summary__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
             <p>A label-exchange reference for every cell from 10,000 exchanges (5 resampling streams of 2,000), the reference gap between types and the excess above it, each with a requirement-cluster bootstrap interval from 4,000 draws as sealed; reference gaps per stream range from 0.4487 to 0.4554 points, and 37 of 4,000 draws put the excess difference at or below 0. Then a post hoc amendment, its readings hash-sealed before it ran: the Llama-minus-gpt-4o contrast of the excess gap from 10,000 paired draws, 5.31 points (0.85 to 10.87), and against an independent-Bernoulli reference 5.31 points (0.83 to 10.87).</p>
           </details>
           <details>

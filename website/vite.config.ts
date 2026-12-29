@@ -1,6 +1,6 @@
 import { defineConfig, type Plugin } from "vite";
 
-// SITE_BASE is the path the host serves the site under; Codex sets it at deploy time.
+// SITE_BASE is the path the host serves the site under; Set it at deploy time.
 // SITE_URL is the public address (ending in /); when set, the share image becomes absolute and the canonical link is written.
 const siteUrl = process.env.SITE_URL;
 

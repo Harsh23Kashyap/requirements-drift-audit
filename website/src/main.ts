@@ -189,7 +189,7 @@ async function renderInspector(d: StudyData): Promise<void> {
   current = undefined;
   $("#export").setAttribute("disabled", "");
   $("#export-note").textContent = "";
-  $("#detail").textContent = "Loading the selected requirement.";
+  $("#detail").textContent = "Loading the saved verdicts for this requirement.";
   $("#compare").replaceChildren();
   $("#rows").replaceChildren();
   const task = d.tasks.find((t) => t.id === pickTask.value)!;
@@ -347,7 +347,7 @@ function setupExport(d: StudyData): void {
       downloadJson(name, sheet, d, ["C1", "C2"]);
       note.textContent = `Saved ${name}. Check it with python3 website/tools/check_export.py ${name}`;
     } catch {
-      note.textContent = "The case sheet could not be built; choose a cell and try again.";
+      note.textContent = "The case sheet could not be saved. Choose a row and try again.";
     }
   });
 }
