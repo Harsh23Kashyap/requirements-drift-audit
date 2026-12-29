@@ -13,3 +13,5 @@ Current publication bytes are listed in RELEASE_FILES.sha256; the historical MAN
 ## Pass-rate clarification
 
 COPY_RELEASE_NOTES.md records the later correction to the applicable-example denominator, the limited reproduction title and the post hoc family-comparison label. The inaccurate all-100-examples wording was removed; the saved counts, calculations and application behavior were retained. The current release inventory is updated separately from the historical archive manifest.
+
+A documentation follow-up marks IDEAS.md as historical planning and directs readers to the corrected findings. It changes no deployed website asset.

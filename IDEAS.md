@@ -1,5 +1,7 @@
 # Ideas
 
+These are historical planning notes, including hypotheses that were later withdrawn. Use [FINDINGS.md](FINDINGS.md) for the results and current interpretation. The label-exchange reference is not a sampling-noise floor, and an interval that includes zero does not show that sampling explains the gap. The family interaction was chosen post hoc. The dated novelty search below is a search record, not a claim that later work has been ruled out.
+
 ## Candidates
 
 1. Noise floor for update regressions (chosen). Permute the two model versions' judged verdicts example by example inside each (requirement, prompt, model pair) cell, take each cell's chance rate of a drop below -20 points, and report the excess regression share by type with a requirement-cluster bootstrap interval. Uses only released verdicts. Links to the question of when a measured regression is real enough to act on.
