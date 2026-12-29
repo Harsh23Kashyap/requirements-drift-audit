@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
-  <title>What Prompts Don't Say, reproduced: drops by model family</title>
+  <title>What Prompts Don't Say: checking model-update counts</title>
   <meta name="description" content="The regression count in What Prompts Don't Say, rebuilt from released outputs, with a label-exchange reference and a Llama and gpt-4o comparison.">
   <meta name="page-type" content="software">
   <meta name="site-kind" content="tech">
   <meta name="theme-color" content="#fcfaf8">
-  <meta property="og:title" content="What Prompts Don't Say, reproduced">
+  <meta property="og:title" content="What Prompts Don't Say: checking model-update counts">
   <meta property="og:description" content="The paper's count of requirements that drop after model updates, rebuilt from released outputs and split by model family.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="share.png">
@@ -73,7 +73,7 @@
           <div class="split__text">
             <h2 id="paper-h">The paper's count over 3,600 cells, rebuilt from released outputs</h2>
             <p>The paper (Findings of ACL) asks what happens to requirements a prompt leaves unsaid. An LLM judge scores each output against 20 requirements per task, over three tasks: product descriptions, commit messages and trip plans.</p>
-            <p>One cell is a requirement, a prompt and a model update. A cell regresses when the pass rate over 100 judged examples falls by more than 20 points from the older model to the newer one, within the Llama or the gpt-4o family.</p>
+            <p>One cell is a requirement, a prompt and a model update. Its pass rate uses only the examples judged applicable to that requirement. It regresses when that rate falls by more than 20 points from the older model to the newer one within the Llama or gpt-4o family.</p>
             <p>Our own code, run on the authors' figshare files without calling any model, gives 214 of 3,600 unspecified cells (5.94%) and 109 of 3,600 specified cells (3.03%), a ratio of 1.96, as in the paper's notebook to 6 decimals. With the requirements resampled, that ratio's 95% interval runs from 1.22 to 4.93.</p>
             <p class="note">Two cells sit exactly on a drop of 1/5; float arithmetic counts them, as the paper's notebook does. An exact rational recount gives 213 against 108 (ratio 1.97), and no conclusion changes.</p>
           </div>
@@ -124,7 +124,7 @@
 
       <section class="section statement" id="split" data-moment="word-highlight" aria-labelledby="split-h" style="--h: 1">
         <div class="wrap">
-          <p class="t-label">Split by model family, at a 20-point drop</p>
+          <p class="t-label">Post hoc family comparison at a 20-point drop</p>
           <h2 class="mo-wh__text" id="split-h">Pooled over six updates, the paper's direction holds. Split by family, the excess gap on unsaid requirements is <strong>5.31 points</strong> larger in the three Llama updates than in the three gpt-4o updates (95% interval 0.85 to 10.87).</h2>
         </div>
       </section>
@@ -174,7 +174,7 @@
       <section class="section section--card" id="inspect" aria-labelledby="inspect-h" style="--h: 2">
         <div class="wrap">
           <h2 id="inspect-h">Inspect one requirement across 20 prompts</h2>
-          <p class="measure">Choose a task, requirement and model update. Each row shows one prompt’s pass-rate change in percentage points (pp); the rose line marks a 20-point drop. Open a row to inspect its 100 verdicts or try one label exchange. Download the case sheet to check the numbers.</p>
+          <p class="measure">Choose a task, requirement and model update. Each row shows one prompt’s pass-rate change in percentage points (pp); the rose line marks a 20-point drop. Open a row to compare its older and newer verdicts or try one label exchange. Download the case sheet to check the numbers.</p>
           <div class="controls" id="controls" role="group" aria-label="Choose a cell">
             <div class="field"><label for="pick-task">Task</label><select id="pick-task"></select></div>
             <div class="field field--wide"><label for="pick-req">Requirement</label><select id="pick-req"></select></div>
@@ -240,7 +240,7 @@
           </details>
         </div>
         <div class="footer__call">
-          <p>Every count above can be checked against the 100 verdicts behind it.</p>
+          <p>Inspect the verdicts behind each cell.</p>
           <a class="btn btn--primary" href="#inspect">Inspect a requirement</a>
         </div>
       </div>
