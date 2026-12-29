@@ -1,5 +1,9 @@
 # Unsaid requirements: model-update regressions against a label-exchange reference
 
+[Open the website](https://harsh-requirements-drift-audit.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/requirements-drift-audit)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 This project reproduces one result of Yang (lead author), Shi, Ma, Liu, Kästner and Wu, "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts" (Findings of ACL 2026, arXiv 2505.13360), from the authors' released judged outputs, compares it with a label-exchange reference, and asks whether the effect differs between the two model families.
 
 ## The question
