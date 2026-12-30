@@ -70,7 +70,7 @@ released-output replay (the reproduction), actual local execution (label-exchang
 
 Our code is MIT (LICENSE). The judged outputs are by the paper's authors, CC BY 4.0; the site repackages only per-example verdict booleans and requirement wording. Fonts, icons and the one copied code module are listed in THIRD_PARTY_NOTICES.md; data sources in DATA_AND_LICENSES.md and SOURCES.md.
 
-Prepared with AI assistance (Claude Code), with every number recomputed from saved outputs. This project is not affiliated with, reviewed by or endorsed by the paper's authors or Carnegie Mellon University.
+Every number was recomputed from saved outputs. This project is not affiliated with, reviewed by or endorsed by the paper's authors or Carnegie Mellon University.
 
 ## Running the scripts from this repository
 

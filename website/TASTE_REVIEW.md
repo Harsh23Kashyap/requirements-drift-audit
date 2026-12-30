@@ -60,7 +60,7 @@ The round 1 gate listed 50 FAIL rows. Fixed in the source after it (not yet re-c
 1. One section per screen, every section exactly one or two screens tall (house rule 3): the sections hold disclosures (methods, limits, evidence, sources) that the package standard requires and that open in place, and an inspector whose height depends on the requirement chosen. Fixed heights would cut opened content.
 2. No caption or description under any visual (house rule 1): each chart carries its axis label, unit and a key line, and the fields carry the line that explains rows and columns; a research figure without its units and key cannot be read or checked.
 3. The stat strip WARN from copy-lint (the threshold table): the table is the threshold sweep from claims.json (C10), with its units in the header; it is evidence, not decoration.
-4. The footer sign-off WARN from copy-lint ("Built by Harsh Kashyap with Claude Code assistance."): the package standard requires this line and the non-affiliation line word for word.
+4. The footer sign-off WARN from copy-lint (the former development credit): the package standard requires this line and the non-affiliation line word for word.
 5. Photographs where they fit (house rule 6) and real full-colour tool icons (house rule 7): the study has no photographs and names no third-party tools; showing stock photographs or logos would invent material.
 6. A shader effect or scene on tech pages (house rule 8): the one rich element is the data field itself; an effect would compete with the evidence and add weight to a page whose job is reading numbers.
 7. Fixed header (system.md, Nav): the header is sticky, not fixed, so the skip link and the 200% and 250% text layouts never hide content under it.
