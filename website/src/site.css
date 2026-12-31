@@ -276,3 +276,8 @@ footer.closing > .wrap { display: grid; grid-template-rows: auto auto; row-gap: 
 @media (min-width: 640px) { p, li, dd, th, td { hyphens: manual; } }
 code, kbd { hyphens: manual; }
 [hidden] { display: none !important; }
+
+@media (max-width: 639px) {
+  footer.closing > .wrap { grid-template-columns: minmax(0, 1fr); }
+  .closing__cta { min-width: 0; overflow-wrap: anywhere; }
+}
