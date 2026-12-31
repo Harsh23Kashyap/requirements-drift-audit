@@ -281,3 +281,9 @@ code, kbd { hyphens: manual; }
   footer.closing > .wrap { grid-template-columns: minmax(0, 1fr); }
   .closing__cta { min-width: 0; overflow-wrap: anywhere; }
 }
+
+.inspector-jump { display: none; }
+#detail { scroll-margin-top: 88px; }
+@media (max-width: 639px) {
+  .inspector-jump { display: inline-flex; margin-bottom: 16px; }
+}
