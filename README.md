@@ -55,7 +55,7 @@ cd website && npm ci && npm run build && npm run check && npm run preview
 
 ## Evidence labels
 
-released-output replay (the reproduction), actual local execution (label-exchange reference, bootstrap, family split, sweep, AMENDMENT-1), locally frozen (PROTOCOL.md and results/freeze.json; AMENDMENT-1.md and results/freeze-amend1.json), separately implemented local validation (results/run-1-validation.json, results/run-amend1-second-validation.json), clean rerun (results/rerun.json, results/rerun-amend1.json), locally QA checked (qa/qa-report.json), awaiting deployment (the site), unrun (the global vs conditional split, repeated generations per example).
+released-output replay (the reproduction), actual local execution (label-exchange reference, bootstrap, family split, sweep, AMENDMENT-1), locally frozen (PROTOCOL.md and results/freeze.json; AMENDMENT-1.md and results/freeze-amend1.json), separately implemented local validation (results/run-1-validation.json, results/run-amend1-second-validation.json), clean rerun (results/rerun.json, results/rerun-amend1.json), locally QA checked (qa/qa-report.json), public deployment ([website](https://harsh-requirements-drift-audit.dhruv249983.chatgpt.site)), unrun (the global vs conditional split, repeated generations per example).
 
 ## Limits
 
